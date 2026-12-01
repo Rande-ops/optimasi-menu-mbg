@@ -26,6 +26,7 @@
     ["Kedelai (tempe, tahu, kecap)", ["tempe", "tahu", "kecap"]], ["Gluten (terigu)", ["terigu"]], ["Santan", ["santan"]], ["Ayam", ["ayam"]],
   ];
   const pasarList = M.daftarPasar(D);
+  const IKON_STAT = [`<path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M8 7c0-1.5 1-2 1-3M12 7c0-1.5 1-2 1-3M16 7c0-1.5 1-2 1-3"/>`,`<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14Z"/><path d="M5 19 13 11"/>`,`<path d="M4 9 5.5 4h13L20 9"/><path d="M4 9h16v2a3 3 0 0 1-5.3 2 3 3 0 0 1-5.4 0A3 3 0 0 1 4 11Z"/><path d="M5 13v7h14v-7"/>`,`<path d="M5 20V10M12 20V4M19 20v-7"/>`];
   const bahanById = Object.fromEntries(D.bahan.map((b) => [b.id, b]));
   const clone = (o) => JSON.parse(JSON.stringify(o));
   const state = { hasil: null, minggu: 0, contoh: null };
@@ -516,7 +517,23 @@
 
   // ------------------------------------------------------------------ beranda
   $("#stats").innerHTML = [[D.resep.length, "resep hidangan lokal"], [D.bahan.length, "bahan dengan data gizi TKPI"],
-    [pasarList.length, "pasar di Sleman & Yogyakarta"], [7, "zat gizi dipantau"]].map(([n, l], i) => `<li><b class="s${i}">${n}</b><span>${l}</span></li>`).join("");
+    [pasarList.length, "pasar di Sleman & Yogyakarta"], [7, "zat gizi dipantau"]].map(([n, l], i) => `<li><span class="stat-ic s${i}" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IKON_STAT[i]}</svg></span><b>${n}</b><span>${l}</span></li>`).join("");
+
+  // pita harga termurah per bahan (data asli harga_pasar.csv)
+  (function pitaHarga() {
+    const termurah = {};
+    D.harga.forEach((h) => { if (!termurah[h.b] || h.h < termurah[h.b].h) termurah[h.b] = h; });
+    const item = D.bahan.filter((b) => termurah[b.id]).map((b) => { const t = termurah[b.id];
+      return `<span class="tick"><i></i><b>${esc(t.p.replace("Pasar ", ""))}</b> ${esc(b.nama)} ${rp(t.h)}/kg</span>`; }).join("");
+    $("#ticker").innerHTML = `<div class="ticker-set">${item}</div><div class="ticker-set" aria-hidden="true">${item}</div>`;
+  })();
+
+  function badgeTarget(key) {
+    const e = D.preset[key].target_gizi.energi;
+    $("#target-badge").textContent = `Target energi ${fmt(e.min)}–${fmt(e.maks)} kkal`;
+  }
+  $$("input[name=qj]").forEach((i) => i.addEventListener("change", () => badgeTarget(i.value)));
+  badgeTarget($("input[name=qj]:checked").value);
 
   async function contoh() {
     // menu contoh cepat untuk beranda, ilustrasi kromosom, dan keranjang pasar
@@ -545,7 +562,7 @@
     const kunci = ["energi", "protein", "karbohidrat", "serat", "zat_besi", "kalsium"];
     $("#hero-biaya").innerHTML = `${rp(hari.biaya)} <small>/porsi</small>`;
     $("#hero-ompreng").innerHTML = `<div class="ompreng ompreng-klik">${isi.map((r, i) =>
-      `<button type="button" class="sekat sekat-lg" data-i="${i}" aria-pressed="false" style="grid-area:${r.komponen};${kvar(r.komponen)}"><small>${NAMA_KOMPONEN[r.komponen]}</small><b>${esc(r.nama)}</b></button>`).join("")}</div>`;
+      `<button type="button" class="sekat sekat-lg" data-i="${i}" aria-pressed="false" style="grid-area:${r.komponen};${kvar(r.komponen)}"><small>${NAMA_KOMPONEN[r.komponen]}</small><b>${esc(r.nama)}</b><i class="meta">${fmt(r.gizi.energi)} kkal · ${rp(r.biaya)}</i></button>`).join("")}</div>`;
     const warnaStatus = { ok: "var(--ok-bar)", dekat: "var(--dekat-bar)", jauh: "var(--jauh)" };
     const bar = (k, v, warna) => {
       const lo = ev.T[k][0], p = lo ? v / lo : 0, w = warna || warnaStatus[ev.statusGizi(k, v).s];

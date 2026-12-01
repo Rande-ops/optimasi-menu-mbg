@@ -473,3 +473,11 @@ dialog[open] { animation: pop .2s var(--ease); }
 button.link { font: inherit; background: none; border: 0; padding: 0; color: var(--brand); font-weight: 700; cursor: pointer; text-decoration: underline; }
 .hero-card .ompreng { aspect-ratio: 1 / .74; }
 .hero-grid { padding-top: 48px; padding-bottom: 56px; }
+
+/* ganti hidangan manual */
+.swap { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+.swap-title { font-weight: 700; font-size: .88rem; margin: 0 0 8px; }
+.swap-row { display: grid; grid-template-columns: 96px 1fr; gap: 8px; align-items: center; margin-bottom: 6px; }
+.swap-row span { font-size: .76rem; font-weight: 700; color: var(--k); }
+.swap-row select { min-height: 36px; padding: 5px 8px; font-size: .86rem; }
+.week-tab b .tag { vertical-align: 2px; margin-left: 4px; }

@@ -12,6 +12,7 @@ Proyek mata kuliah KKPM, Universitas Gadjah Mada, 2026.
 
 - **Susun menu** untuk SD kelas 1–3 atau 4–6: siklus 1–5 minggu yang saling berbeda, ditampilkan sebagai ompreng 5 sekat.
 - **Status gizi per hari** (hijau sesuai, kuning meleset ≤ 10%, merah > 10%) dan rincian biaya serta gizi tiap hidangan.
+- **Ganti hidangan manual** di rincian hari: status gizi, biaya, daftar belanja, CSV, dan cetak langsung ikut diperbarui; bisa dikembalikan ke pilihan algoritma.
 - **Pasar sumber harga**, perbandingan biaya menu di 10 pasar, dan **daftar belanja** (kg, sudah memperhitungkan BDD) dengan sumber harga.
 - **Bahan yang dihindari** (alergi atau tidak tersedia) dan **preferensi nasi minimal** N hari per minggu.
 - **Database resep** (63 resep) dan **tabel harga pasar** (42 bahan × 10 pasar) yang bisa dicari.

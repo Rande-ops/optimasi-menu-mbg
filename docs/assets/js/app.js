@@ -192,7 +192,7 @@
     const tabs = H.minggu.map((w, i) => {
       const dots = w.rinci.hari.map((h) => `<i class="${statusHari(ev, h).lvl}"></i>`).join("");
       return `<button class="week-tab" role="tab" aria-selected="${i === state.minggu}" data-w="${i}">
-        <b>Minggu ${i + 1}</b><span>${rp(w.metrik.biayaRata)} · ${w.metrik.hariLayak}/5 hari sesuai</span><div class="dots" aria-hidden="true">${dots}</div></button>`;
+        <b>Minggu ${i + 1}${w.diubah ? ' <span class="tag tag-new">diubah</span>' : ""}</b><span>${rp(w.metrik.biayaRata)} · ${w.metrik.hariLayak}/5 hari sesuai</span><div class="dots" aria-hidden="true">${dots}</div></button>`;
     }).join("");
     const pasarLabel = cfg.pasar || "Median 10 pasar";
     const hindari = [...cfg.hindari].map((id) => bahanById[id].nama);
@@ -276,7 +276,7 @@
       </div>
 
       <section class="section">
-        <div class="section-head"><div><h2>Menu Senin–Jumat</h2><p>Klik satu hari untuk melihat biaya dan gizi tiap hidangan.</p></div>${legenda()}</div>
+        <div class="section-head"><div><h2>Menu Senin–Jumat</h2><p>Klik satu hari untuk melihat rincian gizi atau mengganti hidangan.</p></div>${legenda()}</div>
         <div class="week">${hari}</div>
       </section>
 
@@ -315,7 +315,7 @@
   }
 
   function detailHari(d) {
-    const H = state.hasil, { ev } = H, R = H.minggu[state.minggu].rinci, isi = R.menu[d], h = R.hari[d];
+    const H = state.hasil, { ev } = H, W = H.minggu[state.minggu], R = W.rinci, isi = R.menu[d], h = R.hari[d];
     const st = statusHari(ev, h);
     const kol = ["energi", "protein", "lemak", "karbohidrat", "serat", "zat_besi", "kalsium"];
     const rows = isi.map((r) => `<tr><td class="sticky"><span class="tag tag-k" style="${kvar(r.komponen)}">${NAMA_KOMPONEN[r.komponen]}</span><br><a href="#resep" data-r="${r.id}">${esc(r.nama)}</a></td>
@@ -325,11 +325,36 @@
     bukaModal(`${HARI[d]} · Minggu ${state.minggu + 1}`, `
       <div class="modal-grid"><div>${ompreng(isi, true)}</div>
       <div><div class="status ${st.lvl}" style="margin-top:0">${st.lvl === "ok" ? "✓ Semua target gizi dan anggaran terpenuhi" : "⚠ " + esc(st.msg.join(", "))}</div>
-      <p class="small muted" style="margin-top:10px">Biaya ${rp(h.biaya)} dari anggaran ${rp(ev.B)} per porsi (${fmt(h.biaya / ev.B * 100)}%).</p></div></div>
+      <p class="small muted" style="margin-top:10px">Biaya ${rp(h.biaya)} dari anggaran ${rp(ev.B)} per porsi (${fmt(h.biaya / ev.B * 100)}%).</p>
+      <div class="swap"><p class="swap-title">Ganti hidangan</p>
+      ${isi.map((r, i) => { const c = KOMPONEN[i], g = W.krom[5 * d + i];
+        return `<label class="swap-row"><span style="${kvar(c)}">${NAMA_KOMPONEN[c]}</span><select data-i="${i}" aria-label="Ganti ${NAMA_KOMPONEN[c]} hari ${HARI[d]}">${H.prep.perKomp[c].map((x, v) =>
+          `<option value="${v}"${v === g ? " selected" : ""}>${esc(x.nama)} · ${rp(x.biaya)}</option>`).join("")}</select></label>`; }).join("")}
+      ${W.asli && W.asli[d].join() !== W.krom.slice(5 * d, 5 * d + 5).join() ? `<button type="button" class="btn btn-text btn-sm" id="swap-reset">Kembalikan pilihan algoritma untuk ${HARI[d]}</button>` : ""}
+      </div></div></div>
       <h3>Biaya dan gizi tiap hidangan (per porsi)</h3>
       <div class="table-wrap"><table class="tbl"><thead><tr><th class="sticky">Hidangan</th><th class="n">Rp</th>${kol.map((k) => `<th class="n">${LABEL_GIZI[k][0]}<br><small>${LABEL_GIZI[k][1]}</small></th>`).join("")}</tr></thead>
       <tbody>${rows}</tbody><tfoot>${tot}</tfoot></table></div>`);
     $$("#modal-body a[data-r]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); detailResep(a.dataset.r, H.prep); }));
+    $$("#modal-body .swap select").forEach((sel) => sel.addEventListener("change", () => {
+      const k = W.krom.slice(); k[5 * d + +sel.dataset.i] = +sel.value; gantiMenu(W, k, d, sel.dataset.i);
+    }));
+    const rs = $("#swap-reset");
+    if (rs) rs.addEventListener("click", () => {
+      const k = W.krom.slice(); W.asli[d].forEach((v, i) => (k[5 * d + i] = v)); gantiMenu(W, k, d);
+    });
+  }
+
+  /** Ganti hidangan secara manual; perhitungan biaya dan gizi tetap memakai evaluator yang sama. */
+  function gantiMenu(W, krom, d, fokus) {
+    const ev = state.hasil.ev;
+    if (!W.asli) W.asli = HARI.map((_, i) => W.krom.slice(5 * i, 5 * i + 5));
+    W.krom = krom; W.rinci = ev.rinci(krom); W.metrik = ev.metrik(krom);
+    W.diubah = W.asli.some((a, i) => a.join() !== krom.slice(5 * i, 5 * i + 5).join());
+    const y = window.scrollY;
+    renderHasil(); window.scrollTo(0, y);
+    detailHari(d);
+    if (fokus != null) { const el = $(`#modal-body .swap select[data-i="${fokus}"]`); if (el) el.focus(); }
   }
 
   function unduhMenu() {

@@ -503,15 +503,49 @@
     let d = r.hari.findIndex((h) => statusHari(ev, h).lvl === "ok" && r.menu[r.hari.indexOf(h)][0].nasi);
     if (d < 0) d = r.hari.findIndex((h) => statusHari(ev, h).lvl === "ok");
     if (d < 0) d = 0;
-    $("#hero-ompreng").innerHTML = ompreng(r.menu[d], true);
-    $("#hero-biaya").textContent = rp(r.hari[d].biaya) + " / porsi";
-    $(".hero-card-head span").textContent = "Contoh · " + HARI[d];
-    const st = statusHari(ev, r.hari[d]);
-    const cap = $(".hero-card figcaption"); cap.className = "status " + st.lvl;
-    cap.textContent = st.lvl === "ok" ? "✓ Semua target gizi dan anggaran terpenuhi" : st.msg.join(", ");
+    piring(r.menu[d], r.hari[d], ev);
+    $("#hero-hari").textContent = HARI[d];
     $("#chromo").innerHTML = HARI.map((h, i) => `<div class="d"><b>${h}</b>${KOMPONEN.map((c, j) => `<div class="g" style="${kvar(c)}"><span>${c}</span>${x[5 * i + j]}</div>`).join("")}</div>`).join("");
     if (!$('[data-page="harga"]').hidden) renderHarga();
   }
+
+  /** "Cek isi piringku": ompreng contoh yang sekatnya bisa diklik untuk melihat sumbangan gizinya. */
+  function piring(isi, hari, ev) {
+    const kunci = ["energi", "protein", "karbohidrat", "serat", "zat_besi", "kalsium"];
+    $("#hero-biaya").textContent = rp(hari.biaya) + " / porsi";
+    $("#hero-ompreng").innerHTML = `<div class="ompreng ompreng-klik">${isi.map((r, i) =>
+      `<button type="button" class="sekat sekat-lg" data-i="${i}" aria-pressed="false" style="grid-area:${r.komponen};${kvar(r.komponen)}"><small>${NAMA_KOMPONEN[r.komponen]}</small><b>${esc(r.nama)}</b></button>`).join("")}</div>`;
+    const bar = (k, v, warna) => {
+      const lo = ev.T[k][0], p = lo ? v / lo : 0;
+      return `<div class="mini"><span>${LABEL_GIZI[k][0]}</span><div class="mini-track"><i style="width:${Math.min(100, p * 100)}%;background:${warna}"></i></div><b>${fmt(p * 100)}%</b></div>`;
+    };
+    const tampil = (i) => {
+      $$("#hero-ompreng .sekat").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === i)));
+      if (i == null) {
+        const st = statusHari(ev, hari);
+        $("#piring-detail").innerHTML = `<p class="piring-judul"><b>Satu piring</b><span class="pill ${st.lvl}">${st.lvl === "ok" ? "✓ semua target terpenuhi" : esc(st.msg.join(", "))}</span></p>
+          ${kunci.map((k) => bar(k, hari.gizi[k], "var(--brand)")).join("")}<p class="piring-tip">Klik satu sekat untuk melihat sumbangan gizinya.</p>`;
+        return;
+      }
+      const r = isi[i];
+      $("#piring-detail").innerHTML = `<p class="piring-judul"><b>${esc(r.nama)}</b><span>${rp(r.biaya)} · ${fmt(r.gizi.energi)} kkal</span></p>
+        ${kunci.map((k) => bar(k, r.gizi[k], KW[r.komponen])).join("")}<p class="piring-tip">% dari target minimum makan siang. <button type="button" class="link" id="piring-semua">Lihat satu piring</button></p>`;
+      $("#piring-semua").addEventListener("click", () => tampil(null));
+    };
+    $("#hero-ompreng").onclick = (e) => {
+      const b = e.target.closest(".sekat"); if (!b) return;
+      tampil(b.getAttribute("aria-pressed") === "true" ? null : +b.dataset.i);
+    };
+    tampil(null);
+  }
+
+  $("#quick").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const key = e.currentTarget.qj.value;
+    form.kelompok.value = key; terapkanPreset(key);
+    state.hasil = null;
+    if (location.hash === "#susun") route(); else location.hash = "susun";
+  });
 
   // ------------------------------------------------------------------ init
   isiPasar(); isiAlergi(); terapkanPreset("kelas1_3"); renderResep();

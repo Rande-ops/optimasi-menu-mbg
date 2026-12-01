@@ -718,3 +718,96 @@ main { margin-top: -88px; }
 .band + .wrap.prose-grid { margin-top: 0; }
 .recipe { border-top: 1px solid var(--line); box-shadow: inset 0 4px 0 var(--k); border-radius: 18px; }
 .recipe:hover { box-shadow: inset 0 4px 0 var(--k), var(--shadow); }
+
+/* ================================================================
+   UI (2) versi 2: header penuh, nav geser di ponsel, kartu daftar, ikon
+   ================================================================ */
+main { margin-top: 0; }
+.topbar { padding: 0; background-color: var(--night);
+  background-image: radial-gradient(at 85% 0%, rgba(163,230,53,.14) 0, transparent 50%), radial-gradient(at 10% 100%, rgba(16,185,129,.18) 0, transparent 55%);
+  border-bottom: 1px solid rgba(255,255,255,.08); box-shadow: 0 10px 24px -18px rgba(0,0,0,.6); }
+.topbar-in { max-width: 1240px; height: auto; min-height: 68px; padding: 10px 16px; border-radius: 0; background: transparent; border: 0;
+  box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; flex-wrap: wrap; gap: 10px 16px; }
+@media (min-width: 720px) { .topbar-in { padding: 10px 28px; } }
+.brand { margin-right: auto; }
+@media (min-width: 961px) {
+  .brand { margin-right: 0; }
+  .nav { margin: 0 auto; background: rgba(2,44,34,.6); border: 1px solid rgba(255,255,255,.1); border-radius: 16px; padding: 4px; }
+}
+@media (max-width: 960px) {
+  .nav { position: static; display: flex; flex-direction: row; order: 3; width: 100%; flex: 1 0 100%; overflow-x: auto; gap: 6px;
+    padding: 8px 0 2px; margin: 0; background: transparent; border: 0; border-top: 1px solid rgba(255,255,255,.1); box-shadow: none;
+    border-radius: 0; scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { flex: none; padding: 6px 12px; font-size: .84rem; border-radius: 10px; color: rgba(209,250,229,.85); }
+  .nav a[aria-current="page"] { background: rgba(255,255,255,.15); color: var(--lime-2); }
+  .btn-cta { padding: 8px 14px; min-height: 38px; font-size: .85rem; }
+}
+@media (max-width: 520px) { .btn-cta { display: inline-flex; } }
+.hero, .band { padding-top: 0; border-top: 0; }
+.hero { padding-top: 8px; }
+.band { padding-top: 0; }
+.band .page-head { padding-top: 32px; }
+@media (max-width: 960px) { .page-head { padding-top: 24px !important; padding-bottom: 36px; } }
+
+/* ringkasan hasil */
+.summary-card { padding: 18px 20px; margin-bottom: 14px; align-items: center; }
+.summary-card .kicker { display: block; }
+.summary-card p { margin-top: 4px; }
+@media (min-width: 961px) { .band + .planner .results { padding-top: 0; } }
+
+/* kartu hari bergaya daftar */
+.day-list { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 12px;
+  box-shadow: 0 8px 20px -16px rgba(28,25,23,.4); transition: transform .2s, box-shadow .2s, border-color .2s; height: 100%; }
+.day-list:hover { transform: translateY(-3px); border-color: #A7F3D0; box-shadow: 0 16px 28px -18px rgba(5,150,105,.45); }
+.day-list .day-head { padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid var(--line); align-items: center; }
+.cost-pill { font-family: var(--num); font-weight: 700; font-size: .76rem !important; color: var(--lime-2) !important; background: var(--night);
+  padding: 2px 8px; border-radius: 7px; }
+.day-list ul { list-style: none; padding: 0; margin: 0 0 auto; display: grid; gap: 5px; }
+.day-list li { display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 10px; font-size: .78rem; font-weight: 600; line-height: 1.25;
+  background: color-mix(in srgb, var(--t) 75%, #fff); border: 1px solid color-mix(in srgb, var(--k) 22%, #fff); }
+.day-list .em { font-size: 1rem; flex: none; }
+.day-list .status { margin-top: 10px; text-align: center; }
+.week { align-items: stretch; }
+
+/* daftar belanja */
+.seg-chips { margin-top: 10px; }
+.seg-chips .chip-btn[aria-pressed="true"] { background: #065F46; border-color: #065F46; color: #fff; }
+.tbl-cek .cek-col { width: 40px; text-align: center; padding-left: 10px; padding-right: 4px; }
+.tbl-cek input { width: 18px; height: 18px; accent-color: #047857; cursor: pointer; }
+.tbl-cek tr.done td:not(.cek-col) { opacity: .5; text-decoration: line-through; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* resep */
+.chip-k[aria-pressed="true"] { background: var(--t); border-color: var(--k); color: color-mix(in srgb, var(--k) 80%, #000); }
+.recipe { padding: 12px; display: flex; flex-direction: column; box-shadow: 0 8px 20px -18px rgba(28,25,23,.4); border: 1px solid var(--line) !important; border-radius: 22px; }
+.recipe:hover { box-shadow: 0 18px 30px -20px rgba(28,25,23,.45); transform: translateY(-2px); }
+.recipe-art { display: flex; justify-content: space-between; align-items: center; background: color-mix(in srgb, var(--t) 60%, #fff);
+  border-radius: 16px; padding: 12px 14px; margin-bottom: 10px; }
+.recipe-art .em { font-size: 2rem; line-height: 1; }
+.rid { color: #A8A29E; font-weight: 600; font-size: .74rem; }
+.recipe h3 { margin: 2px 0 10px; }
+.recipe dl { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); }
+.recipe dd { font-family: var(--num); }
+.modal-hero { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
+.modal-hero .meta { margin: 0; }
+.em-tile { width: 56px; height: 56px; flex: none; border-radius: 16px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.9rem;
+  background: var(--t); }
+
+/* harga pasar: kartu */
+.market-top { grid-template-columns: 1fr; }
+.market-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+.market { border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; background: var(--surface); }
+.market.best { border-color: #10B981; box-shadow: 0 0 0 3px rgba(16,185,129,.18); }
+.mk-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; font-size: .84rem; }
+.mk-top .pill { background: var(--surface-2); color: var(--ink-2); font-family: var(--num); white-space: nowrap; }
+.pill-lime { background: #BEF264 !important; color: var(--lime-ink) !important; font-family: var(--font) !important; }
+.mk-num { font-family: var(--num); font-size: 1.4rem; font-weight: 700; color: #064E3B; margin: 0; }
+.market small { color: #A8A29E; font-size: .76rem; }
+
+/* ikon pada sekat kartu piring */
+.sk-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; margin-bottom: auto; }
+.sk-top small { margin: 0 !important; }
+.sk-top .em { font-size: 1.5rem; line-height: 1; }
+:root { --font: "Inter", "Noto Color Emoji", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.em, .em-tile { font-family: "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif; }

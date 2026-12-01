@@ -26,6 +26,21 @@
     ["Kedelai (tempe, tahu, kecap)", ["tempe", "tahu", "kecap"]], ["Gluten (terigu)", ["terigu"]], ["Santan", ["santan"]], ["Ayam", ["ayam"]],
   ];
   const pasarList = M.daftarPasar(D);
+  const EMOJI_BAHAN = { beras: "🍚", jagung: "🌽", kentang: "🥔", singkong: "🍠", ubi_jalar: "🍠", ayam: "🍗", telur: "🥚",
+    bandeng: "🐟", tongkol: "🐟", kembung: "🐟", teri: "🐟", udang: "🦐", tempe: "🫘", tahu: "🫘", kacang_hijau: "🫘",
+    bayam: "🥬", kangkung: "🥬", sawi: "🥬", daun_singkong: "🥬", kol: "🥬", wortel: "🥕", kacang_panjang: "🥗", buncis: "🥗",
+    labu_siam: "🥒", ketimun: "🥒", tomat: "🍅", pisang: "🍌", pepaya: "🥭", jeruk: "🍊", melon: "🍈", semangka: "🍉",
+    salak: "🌰", apel: "🍎", nanas: "🍍" };
+  const EMOJI_RESEP = { P03: "🌽", P04: "🍛", H05: "🍳", H06: "🍳", H09: "🍳", H03: "🍲", H14: "🍲", S01: "🍲", S03: "🍲", N15: "🥣" };
+  const EMOJI_KOMP = { pokok: "🍚", hewani: "🍗", nabati: "🫘", sayur: "🥬", buah: "🍌" };
+  const ikon = (r) => EMOJI_RESEP[r.id] || EMOJI_BAHAN[r.bahan_utama] || EMOJI_KOMP[r.komponen];
+  // kelompok belanja
+  const KAT_BAHAN = { lauk: ["ayam", "telur", "bandeng", "tongkol", "kembung", "udang", "teri", "tempe", "tahu", "kacang_hijau", "kacang_tanah"],
+    pokok: ["beras", "jagung", "kentang", "terigu", "singkong", "ubi_jalar"], bumbu: ["minyak", "gula_jawa", "gula_pasir", "kecap", "santan"] };
+  const katBahan = (id) => Object.keys(KAT_BAHAN).find((k) => KAT_BAHAN[k].includes(id)) || "sayur";
+  const NAMA_KAT = { semua: "Semua", lauk: "🍗 Lauk", pokok: "🍚 Pokok", sayur: "🥬 Sayur & buah", bumbu: "🧂 Bumbu" };
+  const cekBelanja = (() => { try { return new Set(JSON.parse(localStorage.getItem("mbg-cek") || "[]")); } catch (e) { return new Set(); } })();
+  const simpanCek = () => { try { localStorage.setItem("mbg-cek", JSON.stringify([...cekBelanja])); } catch (e) { /* abaikan */ } };
   const IKON_STAT = [`<path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M8 7c0-1.5 1-2 1-3M12 7c0-1.5 1-2 1-3M16 7c0-1.5 1-2 1-3"/>`,`<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14Z"/><path d="M5 19 13 11"/>`,`<path d="M4 9 5.5 4h13L20 9"/><path d="M4 9h16v2a3 3 0 0 1-5.3 2 3 3 0 0 1-5.4 0A3 3 0 0 1 4 11Z"/><path d="M5 13v7h14v-7"/>`,`<path d="M5 20V10M12 20V4M19 20v-7"/>`];
   const bahanById = Object.fromEntries(D.bahan.map((b) => [b.id, b]));
   const clone = (o) => JSON.parse(JSON.stringify(o));
@@ -44,7 +59,7 @@
     pages.forEach((p) => (p.hidden = p.dataset.page !== h));
     $$(".nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + h && !a.classList.contains("nav-cta")));
     $$(".nav a[aria-current]").forEach((a) => a.setAttribute("aria-current", "page"));
-    $("#nav").classList.remove("open"); $(".nav-toggle").setAttribute("aria-expanded", "false");
+    const cur = $(".nav a[aria-current]"); if (cur) $("#nav").scrollTo({ left: cur.offsetLeft - 24, behavior: "smooth" });
     if (anchor) anchor.scrollIntoView({ block: "start" }); else window.scrollTo(0, 0);
     document.title = ({ beranda: "Menu MBG · Optimasi Menu Makan Bergizi Gratis", susun: "Susun Menu · Menu MBG", resep: "Resep · Menu MBG",
       harga: "Harga Pasar · Menu MBG", metode: "Metode & Evaluasi · Menu MBG", panduan: "Panduan · Menu MBG" })[h];
@@ -52,9 +67,6 @@
     if (h === "harga") renderHarga();
     if (h === "metode") renderMetode();
   }
-  $(".nav-toggle").addEventListener("click", (e) => {
-    const open = $("#nav").classList.toggle("open"); e.currentTarget.setAttribute("aria-expanded", open);
-  });
   window.addEventListener("hashchange", route);
 
   // ------------------------------------------------------------------ helpers
@@ -198,12 +210,12 @@
     const pasarLabel = cfg.pasar || "Median 10 pasar";
     const hindari = [...cfg.hindari].map((id) => bahanById[id].nama);
     $("#results").innerHTML = `
-      <div class="section-head" style="margin-bottom:12px">
-        <div><h2 style="font-size:1.25rem;margin:0">${H.minggu.length > 1 ? `Siklus menu ${H.minggu.length} minggu` : "Menu mingguan"} · ${KELOMPOK[cfg.kelompok]}</h2>
+      <div class="section section-head summary-card">
+        <div><span class="kicker">${H.minggu.length > 1 ? `Siklus menu ${H.minggu.length} minggu` : "Menu mingguan"} · ${KELOMPOK[cfg.kelompok]}</span><h2 style="font-size:1.25rem;margin:2px 0 0">Hasil penyusunan menu</h2>
         <p>${esc(pasarLabel)} · anggaran ${rp(cfg.harga_per_porsi)}/porsi · ${fmt(cfg.jumlah_porsi)} porsi/hari${cfg.min_hari_nasi ? ` · nasi ≥ ${cfg.min_hari_nasi} hari` : ""}${hindari.length ? ` · tanpa ${esc(hindari.join(", "))}` : ""}</p></div>
         <div class="actions">
-          <button class="btn btn-ghost btn-sm" id="aksi-cetak">Cetak / PDF</button>
-          <button class="btn btn-ghost btn-sm" id="aksi-menu">Unduh menu (CSV)</button>
+          <button class="btn btn-ghost btn-sm" id="aksi-cetak">🖨️ Cetak / PDF</button>
+          <button class="btn btn-primary btn-sm" id="aksi-menu">📥 Unduh menu (CSV)</button>
         </div>
       </div>
       ${H.minggu.length > 1 ? `<div class="week-tabs" role="tablist" aria-label="Opsi minggu">${tabs}</div>` : ""}
@@ -226,9 +238,9 @@
 
     const hari = R.menu.map((isi, d) => {
       const st = statusHari(ev, R.hari[d]);
-      return `<button class="day" data-d="${d}" aria-label="Rincian ${HARI[d]}">
-        <div class="day-head"><b>${HARI[d]}</b><span>${rp(R.hari[d].biaya)}</span></div>
-        ${ompreng(isi)}
+      return `<button class="day day-list" data-d="${d}" aria-label="Rincian dan ganti hidangan ${HARI[d]}">
+        <div class="day-head"><b>${HARI[d]}</b><span class="cost-pill">${rp(R.hari[d].biaya)}</span></div>
+        <ul>${isi.map((r) => `<li style="${kvar(r.komponen)}" title="${esc(NAMA_KOMPONEN[r.komponen])}"><span class="em" aria-hidden="true">${ikon(r)}</span><span>${esc(r.nama)}</span></li>`).join("")}</ul>
         <div class="status ${st.lvl}">${st.lvl === "ok" ? "✓ Semua target terpenuhi" : "⚠ " + esc(st.msg.join(", "))}</div></button>`;
     }).join("");
 
@@ -261,10 +273,11 @@
       <span class="v">${p.biaya === minp ? rp(p.biaya) : "+" + fmt(p.biaya - minp)}</span></div>`).join("");
 
     const totalBelanja = belanja.reduce((s, b) => s + b.total, 0);
-    const tBelanja = `<table class="tbl"><thead><tr><th class="sticky">Bahan</th><th class="n">Berat beli</th><th class="n">Harga/kg</th><th class="n">Perkiraan biaya</th><th>Sumber harga</th></tr></thead>
-      <tbody>${belanja.map((b) => `<tr><td class="sticky">${esc(b.nama)}</td><td class="n">${fmt(b.kg, 1)} kg</td><td class="n">${rp(b.hargaKg)}</td><td class="n">${rp(b.total)}</td>
-      <td>${b.sumber.startsWith("Sintetis") ? `<span class="tag tag-warn">sintetis</span>` : esc(b.sumber)}</td></tr>`).join("")}</tbody>
-      <tfoot><tr><td class="sticky">Total bahan (tanpa bumbu)</td><td></td><td></td><td class="n">${rp(totalBelanja)}</td><td></td></tr></tfoot></table>`;
+    const tBelanja = `<table class="tbl tbl-cek"><thead><tr><th class="cek-col"><span class="sr">Sudah dibeli</span>✓</th><th class="sticky">Bahan</th><th class="n">Berat beli</th><th class="n">Harga/kg</th><th class="n">Perkiraan biaya</th><th>Sumber harga</th></tr></thead>
+      <tbody>${belanja.map((b) => { const key = `${state.minggu}:${b.id}`, on = cekBelanja.has(key);
+        return `<tr data-kat="${katBahan(b.id)}" class="${on ? "done" : ""}"><td class="cek-col"><input type="checkbox" data-key="${key}" ${on ? "checked" : ""} aria-label="Sudah membeli ${esc(b.nama)}"></td><td class="sticky">${esc(b.nama)}</td><td class="n">${fmt(b.kg, 1)} kg</td><td class="n">${rp(b.hargaKg)}</td><td class="n">${rp(b.total)}</td>
+      <td>${b.sumber.startsWith("Sintetis") ? `<span class="tag tag-warn">sintetis</span>` : esc(b.sumber)}</td></tr>`; }).join("")}</tbody>
+      <tfoot><tr><td class="cek-col"></td><td class="sticky">Total semua bahan</td><td></td><td></td><td class="n">${rp(totalBelanja)}</td><td></td></tr></tfoot></table>`;
 
     $("#week-view").innerHTML = `
       <div class="kpis">
@@ -277,7 +290,7 @@
       </div>
 
       <section class="section">
-        <div class="section-head"><div><h2>Menu Senin–Jumat</h2><p>Klik satu hari untuk melihat rincian gizi atau mengganti hidangan.</p></div>${legenda()}</div>
+        <div class="section-head"><div><h2>Menu Senin–Jumat</h2><p>Klik kartu hari untuk melihat rincian gizi atau mengganti hidangan.</p></div>${legenda()}</div>
         <div class="week">${hari}</div>
       </section>
 
@@ -298,7 +311,8 @@
       </div>
 
       <section class="section">
-        <div class="section-head"><div><h2>Daftar belanja mingguan</h2><p>Berat beli sudah memperhitungkan bagian yang dapat dimakan (BDD), untuk ${fmt(cfg.jumlah_porsi)} porsi/hari.</p></div>
+        <div class="section-head"><div><h2>Daftar belanja mingguan</h2><p>Berat beli sudah memperhitungkan bagian yang dapat dimakan (BDD), untuk ${fmt(cfg.jumlah_porsi)} porsi/hari. Centang bahan yang sudah dibeli.</p>
+          <div class="chips seg-chips" id="kat-belanja" role="group" aria-label="Filter kategori">${Object.entries(NAMA_KAT).map(([k, l]) => `<button type="button" class="chip-btn" data-kat="${k}" aria-pressed="${k === "semua"}">${l}</button>`).join("")}</div></div>
           <div class="actions"><button class="btn btn-ghost btn-sm" id="aksi-belanja">Unduh daftar belanja (CSV)</button></div></div>
         <div class="table-wrap" style="max-height:440px">${tBelanja}</div>
       </section>
@@ -310,6 +324,14 @@
       </section>`;
 
     $$("#week-view .day").forEach((b) => b.addEventListener("click", () => detailHari(+b.dataset.d)));
+    $$("#kat-belanja button").forEach((b) => b.addEventListener("click", () => {
+      $$("#kat-belanja button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      $$("#week-view .tbl-cek tbody tr").forEach((tr) => (tr.hidden = b.dataset.kat !== "semua" && tr.dataset.kat !== b.dataset.kat));
+    }));
+    $$("#week-view .tbl-cek tbody input").forEach((c) => c.addEventListener("change", () => {
+      c.checked ? cekBelanja.add(c.dataset.key) : cekBelanja.delete(c.dataset.key);
+      c.closest("tr").classList.toggle("done", c.checked); simpanCek();
+    }));
     $("#aksi-belanja").addEventListener("click", () => unduhCSV(`daftar_belanja_minggu${state.minggu + 1}.csv`,
       [["bahan", "berat_beli_kg", "harga_per_kg", "perkiraan_biaya", "sumber_harga"],
        ...belanja.map((b) => [b.nama, Math.round(b.kg * 10) / 10, b.hargaKg, Math.round(b.total), b.sumber])]));
@@ -418,7 +440,8 @@
     else list.sort((a, b) => KOMPONEN.indexOf(a.komponen) - KOMPONEN.indexOf(b.komponen) || a.id.localeCompare(b.id, "id", { numeric: true }));
     $("#count-resep").textContent = `${list.length} dari ${prepDefault.semua.length} resep`;
     $("#grid-resep").innerHTML = list.map((r) => `<button class="recipe" style="${kvar(r.komponen)}" data-r="${r.id}">
-      <div class="recipe-top"><span class="tag tag-k" style="${kvar(r.komponen)}">${NAMA_KOMPONEN[r.komponen]}</span><small>${r.id} · ${esc(r.cara)}</small></div>
+      <div class="recipe-art"><span class="tag tag-k" style="${kvar(r.komponen)}">${NAMA_KOMPONEN[r.komponen]}</span><span class="em" aria-hidden="true">${ikon(r)}</span></div>
+      <small class="rid">${r.id} · ${esc(r.cara)}</small>
       <h3>${esc(r.nama)}</h3>
       <dl><div><dt>Biaya</dt><dd>${rp(r.biaya)}</dd></div><div><dt>Energi</dt><dd>${fmt(r.gizi.energi)} kkal</dd></div><div><dt>Protein</dt><dd>${fmt(r.gizi.protein, 1)} g</dd></div></dl>
     </button>`).join("") || `<div class="empty" style="grid-column:1/-1"><h2>Tidak ada resep yang cocok</h2><p>Coba kata kunci lain atau hapus filter komponen.</p></div>`;
@@ -429,8 +452,9 @@
       <td class="n">${rp(prep.bahan[b.id].harga_kg)}</td><td class="n">${rp(b.biaya)}</td><td>${b.sumber.startsWith("Sintetis") ? '<span class="tag tag-warn">sintetis</span>' : esc(b.sumber)}</td></tr>`).join("");
     const label = { pati: "Sumber pati", olahan_kedelai: "Olahan kedelai", gorengan: "Gorengan" };
     bukaModal(r.nama, `
+      <div class="modal-hero"><span class="em-tile" style="${kvar(r.komponen)}" aria-hidden="true">${ikon(r)}</span>
       <div class="meta"><span class="tag tag-k" style="${kvar(r.komponen)}">${NAMA_KOMPONEN[r.komponen]}</span><span class="tag" style="background:var(--surface-2)">${r.id}</span>
-      <span class="tag" style="background:var(--surface-2)">Dimasak: ${esc(r.cara)}</span>${r.label.map((l) => `<span class="tag tag-warn">${label[l] || l}</span>`).join("")}</div>
+      <span class="tag" style="background:var(--surface-2)">Dimasak: ${esc(r.cara)}</span>${r.label.map((l) => `<span class="tag tag-warn">${label[l] || l}</span>`).join("")}</div></div>
       <div class="kpis kpis-sm" style="grid-template-columns:repeat(4,1fr)">${["energi", "protein", "lemak", "serat"].map((k) =>
         `<div class="kpi"><span>${LABEL_GIZI[k][0]}</span><b>${fmt(r.gizi[k], k === "energi" ? 0 : 1)}</b><small>${LABEL_GIZI[k][1]}</small></div>`).join("")}</div>
       <h3>Komposisi per porsi</h3>
@@ -444,7 +468,7 @@
       ...r.rincianBahan.map((b) => [r.id, r.nama, r.komponen, b.nama, Math.round(b.gram * 10) / 10, Math.round(b.beli * 10) / 10, Math.round(b.biaya)]),
       [r.id, r.nama, r.komponen, "bumbu", "", "", r.bumbu || 0]]));
   }
-  $("#filter-komp").innerHTML = KOMPONEN.map((c) => `<button type="button" class="chip-btn" aria-pressed="false" data-k="${c}">${NAMA_KOMPONEN[c]}</button>`).join("");
+  $("#filter-komp").innerHTML = KOMPONEN.map((c) => `<button type="button" class="chip-btn chip-k" style="${kvar(c)}" aria-pressed="false" data-k="${c}">${EMOJI_KOMP[c]} ${NAMA_KOMPONEN[c]}</button>`).join("");
   $$("#filter-komp button").forEach((b) => b.addEventListener("click", () => {
     const k = b.dataset.k; filterKomp.has(k) ? filterKomp.delete(k) : filterKomp.add(k);
     b.setAttribute("aria-pressed", filterKomp.has(k)); renderResep();
@@ -470,8 +494,9 @@
     const menu = state.hasil ? state.hasil.minggu[state.minggu].rinci.menu : state.contoh?.menu;
     if (menu) {
       const faktor = state.hasil ? state.hasil.faktor : 1, pp = M.biayaPerPasar(D, menu, faktor), mx = Math.max(...pp.map((p) => p.biaya)) * 1.03;
-      $("#pasar-bars").innerHTML = `<div class="bars">${pp.map((p, i) => `<div class="bar-row"><span>${esc(p.pasar.replace("Pasar ", ""))}</span>
-        <div class="bar-track"><div class="bar-fill${i ? " dim" : ""}" style="width:${(p.biaya / mx) * 100}%"></div></div><span class="v">${rp(p.biaya)}</span></div>`).join("")}</div>
+      $("#pasar-bars").innerHTML = `<div class="market-grid">${pp.map((p, i) => `<div class="market${i ? "" : " best"}">
+        <div class="mk-top"><b>${esc(p.pasar)}</b><span class="pill${i ? "" : " pill-lime"}">${i ? "+" + rp(p.biaya - pp[0].biaya) : "Termurah"}</span></div>
+        <p class="mk-num">${rp(p.biaya)}</p><small>rata-rata per porsi · ${esc(p.wilayah.replace("Kabupaten ", ""))}</small></div>`).join("")}</div>
         <p class="small muted" style="margin:12px 0 0">${state.hasil ? "Memakai menu yang terakhir Anda susun." : "Memakai menu contoh; susun menu Anda sendiri untuk perbandingan yang sesuai."}
         Termurah: <b>${esc(pp[0].pasar)}</b>, selisih ${rp(pp[pp.length - 1].biaya - pp[0].biaya)}/porsi dengan yang termahal.</p>`;
     }
@@ -562,7 +587,7 @@
     const kunci = ["energi", "protein", "karbohidrat", "serat", "zat_besi", "kalsium"];
     $("#hero-biaya").innerHTML = `${rp(hari.biaya)} <small>/porsi</small>`;
     $("#hero-ompreng").innerHTML = `<div class="ompreng ompreng-klik">${isi.map((r, i) =>
-      `<button type="button" class="sekat sekat-lg" data-i="${i}" aria-pressed="false" style="grid-area:${r.komponen};${kvar(r.komponen)}"><small>${NAMA_KOMPONEN[r.komponen]}</small><b>${esc(r.nama)}</b><i class="meta">${fmt(r.gizi.energi)} kkal · ${rp(r.biaya)}</i></button>`).join("")}</div>`;
+      `<button type="button" class="sekat sekat-lg" data-i="${i}" aria-pressed="false" style="grid-area:${r.komponen};${kvar(r.komponen)}"><span class="sk-top"><small>${NAMA_KOMPONEN[r.komponen]}</small><span class="em" aria-hidden="true">${ikon(r)}</span></span><b>${esc(r.nama)}</b><i class="meta">${fmt(r.gizi.energi)} kkal · ${rp(r.biaya)}</i></button>`).join("")}</div>`;
     const warnaStatus = { ok: "var(--ok-bar)", dekat: "var(--dekat-bar)", jauh: "var(--jauh)" };
     const bar = (k, v, warna) => {
       const lo = ev.T[k][0], p = lo ? v / lo : 0, w = warna || warnaStatus[ev.statusGizi(k, v).s];

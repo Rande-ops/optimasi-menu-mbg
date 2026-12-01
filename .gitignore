@@ -1,0 +1,16 @@
+# dokumen proposal dan presentasi (tidak dipublikasikan)
+*.docx
+*.pptx
+*.pdf
+*.zip
+proposal_pdf/*
+!proposal_pdf/dataset/
+proposal_pdf/dataset/Indonesian_Food_Recipes.csv
+proposal_pdf/dataset/*.pdf
+
+# hasil lokal
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

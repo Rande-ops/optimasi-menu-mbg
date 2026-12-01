@@ -1,0 +1,1557 @@
+{
+    "tgl_terakhir_verif": "2026-10-29T07:07:28.341Z",
+    "recordsTotal": 50,
+    "recordsFiltered": 50,
+    "data": [
+        {
+            "id_harga_pangan": "eyJpdiI6IitDQWdTOEhSQzBHT1ZINjJsVDBHSHc9PSIsInZhbHVlIjoiS0N5MVJoM1B5NkRYTlNqZnF4N1BDZz09IiwibWFjIjoiNmVlYjA2ZGQxM2U4NGJlMDA1Nzg5NjNkOTFkOGViYzc1NTU3ZjgzNTNmN2QzYjZhNGU1MTM3NzExMTBhMDQ2YiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 4,
+            "harga_pangan": 90000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:28.342Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Tetelan,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/xiaLZxChScuNSTe9RMaiX9lcjAQpvTDfHnlXjuyU.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Imhib1JNcmsxUDFlbmtNMjZPalJKOEE9PSIsInZhbHVlIjoiZncyNGhtZU1mYTl4UHM3UzI3bEs2Zz09IiwibWFjIjoiYjM5NjM2ZjNjYTViMmJiNjJmZmQxMjdmYzc1NzFiNTNmNTExYjA4MTMyNTU2YTVhMTFkOTFiZjc4MDgyY2NhZCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 46,
+            "harga_pangan": 20000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:28.238Z",
+            "komoditas": {
+                "nama_komoditas": "Minyak Goreng Kemasan Premium,1 lt",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/36lni98yQjZ3yTjXsi2QpqJGdjeSPyMbFgWjj6Gi.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlVWWVJHOGFTbmgxdXROZE9WczVMeWc9PSIsInZhbHVlIjoiS0wzREI3MFY4OGZISnhrczFKVGxtZz09IiwibWFjIjoiYjRkN2JlOGJiNmI3NTBkYmE5Mjg3Mzg4NjYwYTQ5ZjM3NWM0OGNkNzdmYTUzMWI1YjFjZmRhYmYwZDAwZGIzNyIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 47,
+            "harga_pangan": 15700,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:28.140Z",
+            "komoditas": {
+                "nama_komoditas": "Minyakita,1 lt",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/b1mn1dGwJTkO0xx3zQg5ydHvP0Pkmnj8HS9ePVr9.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ikg1Sjl0OHVyVEtLTTBPRFhWblFDSVE9PSIsInZhbHVlIjoiSEFHcExTazJFN2JQUWJqa1ljOGlnZz09IiwibWFjIjoiZDI1MDJjNDU2ZDQxNDcyNTAxYjQyNTNkODg5NzIyMDg0MTk3YTgzNzVmZTZjYzI0ZGZmMDRhZTkyNjk2MGRmNSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 7,
+            "harga_pangan": 25000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:28.031Z",
+            "komoditas": {
+                "nama_komoditas": "Telur Ayam Ras,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/9UWJKvqt5DXjdl53cJw9tL0lpTPk2gl1Em7xAgWR.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Im1QS3MzNFJnbVZsNEhNdXBob0kybXc9PSIsInZhbHVlIjoiQ3BXSnBjT3RmdkdUcjhFQzFCSEF6QT09IiwibWFjIjoiNjc5MDNkMzc0YWFkODNhNjZkNTAyYzk1MTA3ZGU1NjM2NjgzNTI5NjllODhkM2IyNjIyMzMwMmVlZmI3MDk4NCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 31,
+            "harga_pangan": 26000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:27.830Z",
+            "komoditas": {
+                "nama_komoditas": "Kacang Hijau,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/r3FWrC6o9cYEeYYvkxI1zjM5lfHICPnVfKAQ2UFG.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlVnYjQrZ2JzMXJ4dWV6Rno0V0xqdVE9PSIsInZhbHVlIjoiV2U0UHczTHFQSHNTSjFKaEo3b0dVZz09IiwibWFjIjoiMzZlNmQwMGQwYTRiYmY5Zjg0ZTk0YzE0ODY2MWI5NjJjZTYyYzc2ZjE0ZWRkYzYyNThhNDg3MWU5M2EwNzkyYSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 22,
+            "harga_pangan": 36000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:27.641Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Putih Kating,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/yyAfDFQddopCfIvOHtTRpCqyXOThe9VG3KvuLUYm.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkU0dS9SMDJuRjRXenB5VGlCQkRCVmc9PSIsInZhbHVlIjoibHBWZmRnTUE1bUlhSUlycEUvK0ovZz09IiwibWFjIjoiNmI3ZGM4MDFiM2VhNzFjNWFhMDQzODFkZTlmZjI1OTRjNTlkMDFmMjE0MDgzMGZlYzg5YWNhOGRkMDI2YmRjNiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 28,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:27.259Z",
+            "komoditas": {
+                "nama_komoditas": "Garam Halus,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/WpredmRVtUEuOQlIyRghpVARwPb0bbX9jbGuQjFI.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InJUbkNxL3MxY1lqODl4N2ljQ0VjVlE9PSIsInZhbHVlIjoiMktjZWhjcExKVUZuNVEvd3pXTmVuQT09IiwibWFjIjoiZDM3NGUzMmE5Nzg0MjYyYTU4ZGQ2OWQ2OWIwYzgwMTMxZDc2M2EzN2MzY2QyMWY1MmUyNTEwYjExYmQwYzNhYSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 1,
+            "harga_pangan": 150000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:27.237Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Paha Depan,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Nw2Miy66cbf4kvj2iWMgrbF5SvALVcgkhhfN4VIt.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImJXTnZsdFhBS0NqSkExN0hkZk5IMnc9PSIsInZhbHVlIjoiNm5HL1ZyZ2pXbFNYb3hoczJGaWJKZz09IiwibWFjIjoiZTMyYjkyYWFkZjdkYTdlZDk1YWQ2OWZmZTA5ZWMxYmM5NGE4MjhhYzI3NGQ0YWQ4ZmRiNDgzODg2NmU4NWY1ZSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 2,
+            "harga_pangan": 153333.3,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:27.140Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Paha Belakang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/cc8iUEqXCWW734JOKHiuOQ8pZAgApChrBitGnPyl.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkhZZi83UkMrYURkL2xkZWpHbE10YVE9PSIsInZhbHVlIjoiUHloM0o1S1BFMFVRMTd5TTB4a0NsUT09IiwibWFjIjoiMTI5YjdiZTY4YmRiYmU2OTQ1M2NkODI5OWE1NTcxMzJmYTZlZWJjNzdhMDY5OWE0ZDIwODc0ODE0MWU5MTRiNiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 30,
+            "harga_pangan": 38000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:27.045Z",
+            "komoditas": {
+                "nama_komoditas": "Kacang Tanah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/QsdZqVOTQ6hnb3qDpmzOZRWSHfAwPPzM7Sk7C7ix.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ik5EN3RGMHBUMjduOUl0UzlxT1RDa1E9PSIsInZhbHVlIjoidDNEUDFyVVByRGFCMmNWZVBMdi8rQT09IiwibWFjIjoiNjRiN2ZhMjA1YjNlMzhjZmNjZWJiMzMyM2M5NTIzYjI1NTc0OTE2NjYzODgyMWIzNWUxMmQyM2RmMzAxNmM0MCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 6,
+            "harga_pangan": 105000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:27.031Z",
+            "komoditas": {
+                "nama_komoditas": "Ayam Kampung Utuh,1 ekor",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/xQxTREQLy6eLFirCHPr4R5OPkQIv7Mh1owmdZs8q.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ik1xaUN2a25oUXJCbGlsMkpyZ0dwMUE9PSIsInZhbHVlIjoiRk5WVHM1eTNRVFprUjhhSXg1MzEwZz09IiwibWFjIjoiOWFiNWRkNjc1NGExYjViMTNhOTliZmU2ODUxYzMwZGQ0YjFjYmMxNzQzMDljODdmNzc1NjVjYTVlYjA0N2MzMCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 23,
+            "harga_pangan": 40000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.948Z",
+            "komoditas": {
+                "nama_komoditas": "Ikan Teri,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/qlXdER4oVYnevEXPDJp006hhROOtw87t0JC6uJHE.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ijd6NlIwYVE5R2llRFAzVktaUVFKMlE9PSIsInZhbHVlIjoiZFM2TXMrbmZoWCt3K0pDN2lOZEZKQT09IiwibWFjIjoiNjk1MzE3M2Q3MzRmMzIzZWUxYjFiMzRkYTdjZTRjZDU3ZmZlNzk3ZTBjMmE0YTY0MDQ0ZDY1YzRjNTNhOTBjZiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 25,
+            "harga_pangan": 44700,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.933Z",
+            "komoditas": {
+                "nama_komoditas": "Ikan Bandeng,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/csaMa6gN5mt4TQFOdkdbsZdCUPweKHU4K6sqicBJ.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkZiWlJkemhSeFI1ckNpYXlwcEJQcVE9PSIsInZhbHVlIjoiblhDck5ldERjRXFRTkRTMWlmUUozZz09IiwibWFjIjoiY2Y1OTVjNDI2ZTBmNzc5MzQ4MTFlMTY0ZTEwZGQ0ZTI4MzI1M2NiNmYwOWMzYTM0Yjk0MzA2Njc2YjA5OTlkOSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 33,
+            "harga_pangan": 15000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.742Z",
+            "komoditas": {
+                "nama_komoditas": "Pisang Lokal,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/1CiUbeGfTMr5F6NdLemc3H5VTk1mVapadYeX8Nql.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImtTTDZPWlUyR2JYQUhIeWRxNWtQNGc9PSIsInZhbHVlIjoieUg0YnNGZGgwdXN6VUo4VDRtVmEzZz09IiwibWFjIjoiYmMzODc5ZWU4Njk2MjQwZDBhZGJjOWExMjQ3YjBlZDEwNjAzMDJkNGUyMmFjMmRlZmY1N2I5MjRmZGFmOWFiMCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 13,
+            "harga_pangan": 9000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.637Z",
+            "komoditas": {
+                "nama_komoditas": "Tahu Putih,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/zUVXMeEkDDIY91PSGblQbwFp6hiaZI0urq6ZrzsK.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InVYS3orUFdUUGl6emNrMVJxNkhhUUE9PSIsInZhbHVlIjoiMzBtSkxJalpvWGlrQkZFNkVFSHRwUT09IiwibWFjIjoiZjlmYmUyMTM1Mjg2NTVlZDRjOTMwMDQyY2Q3NjcxMGE4NGVhZmE3MGUwMDExNTM3MjQ3MjQ2ZWRlYjZlOGY4NCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 55,
+            "harga_pangan": 13000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.543Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap IR 64 (Medium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/HaPLrWOofW1j3DOyWSB5TAunH815W45FtEf1Rrfk.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjU4eC9rNVk0elVSdlVWNmd5amZ5WWc9PSIsInZhbHVlIjoiL2ExY0RJWkVSemVzdGV0T1NEUDlkQT09IiwibWFjIjoiMzliMzc1MDhlYjQxNmMyN2ZhODZhM2U1OWYzYmNiMGM2YjUwZGI5MmU1OTc3NTc2Mjg3NjVmNzc5ZDIzYjViZiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 19,
+            "harga_pangan": 26000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.438Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Merah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/dS9kBuGPwnCh6z2ZA7lydMq4t1JMLvAiajN1jE7F.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IitMcDN6eUY3djREaTJTT2tvQ2JGWnc9PSIsInZhbHVlIjoiRGpTV1FvbEdJQUJkaHhDVm82NFI4Zz09IiwibWFjIjoiZTQwN2NhZTBkOWY2MmQzYzI3MTg0YjBiOWUyNjAyY2FmOWRmMjM3ZGVlMGU0MGE4ZmU1ZGRiZDRiNzAzM2U4ZSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 20,
+            "harga_pangan": 30000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.251Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Bombai,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Lz5d8TTqe5YjzhTs6Jul8iea1I6ZKatZx0DNS7Xw.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImoyTG1RMm5oYjAxTExjQS96Um53Tmc9PSIsInZhbHVlIjoiSEQvZHRDRXBLNHl5VUxaemxMVlYyQT09IiwibWFjIjoiYTk1MDMxZjE0ZjI1YjUwMGM4N2RmYmVlNzZiNzBhNjE1MjgzYWQ2OGJmMzMzYzZiOWQxZjc4YzRiODcxZTFlZiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 29,
+            "harga_pangan": 3000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.235Z",
+            "komoditas": {
+                "nama_komoditas": "Mie Instan, 1 bks",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/BXBgySoDu1FteEavnuuguJiUgwsDNFk8n0scl1Lh.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkwvWFZzSVVKVmozakVaR0ttZWJoMmc9PSIsInZhbHVlIjoiZUZGUnIwMFMyaU9ybWZVV1hiU1NLZz09IiwibWFjIjoiZDQwOTk2MTAzNjdmNTYwODk2OTkzN2RlMTgxZWM4NzAyOThjNzY0N2EzNmY4YmFmNTM1ZTkyMWIzYzE4ZWZhNiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 14,
+            "harga_pangan": 15000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.044Z",
+            "komoditas": {
+                "nama_komoditas": "Tempe Bungkus,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/HM04pJxpW8qBGDjZw42m3TH3LfOLmC5sah6Xe6rN.jpg",
+                "satuan": {
+                    "id_satuan": 3,
+                    "nama_satuan": "Bungkus"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImZHeWR3cW5rTDJOMnFCTWhKUk9Zc2c9PSIsInZhbHVlIjoiUVhNa1d0WXFwdXg3WmEvbit5NnBUZz09IiwibWFjIjoiNTM5MmEwM2FmOTVjYzY1YjRmZmI5NjE2MmJiNzY4OTk4MDYwMTUwMzk4YTg3YTA2YTYyZTI2MGZmNTFkYTZiOSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 9,
+            "harga_pangan": 12500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:26.031Z",
+            "komoditas": {
+                "nama_komoditas": "Susu Kental Manis, 370 gr",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/dOwkcrZBhv6i4YttliThWse9ZmilkeqS9S8Rpd5F.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ilg1ZnJxY2ZhYUJxb0hRNzdCVy9UelE9PSIsInZhbHVlIjoiL2RZVmFrZG9HWmhwM2lIc0NKKzBQUT09IiwibWFjIjoiMWU5MDVlYzExNTA0OGI2YjQ4MWI0ZTkxNWQxNDk5ZGM4YWNhMzczYzk2Mjk4M2U0OTUyZmM1ZWZhM2I4NmU1NCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 3,
+            "harga_pangan": 105000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.839Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Sandung Lamur,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/5gOXp49eMjRFB8rZIGE91ozL2BmVttMeZx9xKl28.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImNmbXltYXJ2NWx4enFkVU1aMjdaSmc9PSIsInZhbHVlIjoiZ2ZvS0drYlZtRS96cTlyQ3htdW02Zz09IiwibWFjIjoiZTRmMjQ3NTNjNTRhMDA2OWUwNWE4ODgxM2U4ZGFkYjY2NjM1ZDQwYzhkODliNzY2MmVmZGYwZDI2ZGE3YjE1YSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 5,
+            "harga_pangan": 38000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.739Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Ayam Ras Karkas,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/ruUIVCpEBfS1jTyxdKSrrgRHJF6kg9riKnhfwbxZ.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InBhME5jVFMzTFdqaHhsSUZXbE8waXc9PSIsInZhbHVlIjoiY1RiRWUwRGN4eWFaTzRsWmgzKzBoQT09IiwibWFjIjoiODBhZjM1YzAwMjM5M2ZmMDc1N2U1ODZjNTIzNGVmNjI3MTNhM2Y5MjZkMDY3MGM1MjE5OWNiZDAzOTUxMjg4NiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 44,
+            "harga_pangan": 17500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.643Z",
+            "komoditas": {
+                "nama_komoditas": "Gula Pasir Kemasan, 1kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/jSWKUI2D3Jst1qrsxo31KmkDJWDLzxxrhogB6789.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkxpMXF4RnYrVDVQOGV1S3BUV0FZQWc9PSIsInZhbHVlIjoid005UzR1V2pHTzF4K1NEdXJoNjdxUT09IiwibWFjIjoiZDIzZjg4ZmQwYWZlZjIyYzc1MTIwYTY2NDgxNDIyZTdlOGY0MWUzODViMjQ5YTdlMTg1YjYyMTIyNWY0YmY3YSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 15,
+            "harga_pangan": 50000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.540Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Merah Keriting,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/yU2j9OH3rFPgfnosH10fUAiX9FTrdP4KRaYjV0dL.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlM4bUtVRXFoK1VmclVaKzZQTnNQZnc9PSIsInZhbHVlIjoiRUNSbzduci9VWUdWakM1OVNGUU9Mdz09IiwibWFjIjoiYTY4NmZhMzFkYjMwY2JmNjExMGFkZmIwZWIzYzA5NzYyNDAwOWI3ZDUwNTJjOGJmZmM4YzY4YzhkY2JmNmIwYiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 16,
+            "harga_pangan": 50000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.441Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Merah Besar,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/qhwaFYpsNj2gtlCZXN7eOnxNtuhZ0D2y1iOmkIcY.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkJUTWtLSWtRYjZvNXZDcDBuWlBMd0E9PSIsInZhbHVlIjoiVTFDSnE3UTBvNGtRSzhlMlNIOWUxUT09IiwibWFjIjoiNzU3ZjhlYWJiOTA4NDJiMjgxMjVkNThiNGJjYTE1ZmRlMmIwZDQ5MzY4NDFhYTk3Mjc4OWFhYTUxMzJhYzQ5MCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 17,
+            "harga_pangan": 57000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.361Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Rawit Merah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/UNBUbn9MMvxQ1qJ99VoaAK1aay85F11MRSrPZRmN.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InZ5MTYwOU5JdUlwYTlBTFBPa1h2bVE9PSIsInZhbHVlIjoiTnk0WFNhSjNVaFdScG9GMjY4SndlZz09IiwibWFjIjoiY2EyYjRiMzVmMTAxN2I2OTI5MGI5ZWFlZWI5N2IwMzllOWRiYWM0ZGI1ZDRkY2E3NTlkMzZjODhmMzJiYWE2MCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 12,
+            "harga_pangan": 11000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.244Z",
+            "komoditas": {
+                "nama_komoditas": "Kedelai Impor,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/0VQvju5LnuNB2zYwHvMWb4ywam0GEVsVvwxc2mI2.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkJudGhob3hUR2pScmNQQ0dJYjVZWHc9PSIsInZhbHVlIjoiM2k0RG5pNmYweGtGSXM4UGUra0Vydz09IiwibWFjIjoiZGMyYjViNzQxMzQzZDJlZWQzYzg3MGY1ZDA3NGZhMDI1NDY4NmQ0NjIzMmFkMDUzMjFlYTI4MzFiNGJmM2U5ZiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 34,
+            "harga_pangan": 17000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:25.230Z",
+            "komoditas": {
+                "nama_komoditas": "Jeruk Lokal,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/XvB6umt0hcX0bo99kXC0DccIHwCQJPGXWiIUY82l.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjlXNlBwOVBoblZ4YnpwTk9GNkFXeFE9PSIsInZhbHVlIjoiM1Z1Rk9iOTJJZ01rTDlMZjJJc2F4dz09IiwibWFjIjoiZmNkZTI5YzBlNTM1ZWUxZWJlNWQwZWNiYjU5MWYxM2E5ZGE5MWM3ZWFkN2RkZGE0OGEyNzNmZjJhNjMzMGEwOCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 40,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.933Z",
+            "komoditas": {
+                "nama_komoditas": "Ketimun Sedang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/uFU6uP57y40Vj4Ojcq2A0z5yI4QvIBudnIhTnV8Q.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ikw0NWFscWxkeVd1WXdQS0U4Y2g1K0E9PSIsInZhbHVlIjoibE5jVDgyQTg5VTJZeEFFTVlhWW41dz09IiwibWFjIjoiNDQyODhjNjAwYWJiYTQ0MDA0ODNlYzVjZWRlMGI0NjAwNDllMWE0OTJlNTcwMjUzOGJhNzg0ZDg0ZjEzODMwOSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 51,
+            "harga_pangan": 20000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.647Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap Angsa (Khusus)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/013yAxBd9D8qkiLkVbuRactZLXQfX22BwBlTdBXq.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkVLbzJkYlNlT2g3TGZYaktiK2pNWmc9PSIsInZhbHVlIjoiRzh5OVBQUkdKR1BPbG1kcDIwVGRzdz09IiwibWFjIjoiMGNhZDgyM2U3Yzc2NjJlMGUzODAyMjgwM2FjNzRjMzVkZWVkOTExNDZiODUxM2UyZjg2MmE1ZGE2OGIwYzlhYiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 53,
+            "harga_pangan": 14500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.634Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap mentik wangi (Premium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/6xkeLVGVKW0LRlwESHUoPewl1hl4IZtGmlUFfzXj.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkNyMjUwZFdsZncwbGJMdnJROTlPM2c9PSIsInZhbHVlIjoiSGFCbDhxTlNwSzcvTUgwNHYxVGJ3dz09IiwibWFjIjoiNzI0MWE1M2U4OTYzZjdkYTAyOWFkMmQyZmZkOTk4ZDk3NGQ4ODU1ZTlmOTk2NGFiMDA4NzlhYWJiYzk3ZDZkNCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 54,
+            "harga_pangan": 13000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.546Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap C4 (Medium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/rYAhauito2eaa30wGKSwYn3GFyPExUkkhL44Nh0f.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImM0U1p6UitvZk45bDVPUVJNTE56aWc9PSIsInZhbHVlIjoibURETWRKWWhSV3VtbnpHQVlmeTNLZz09IiwibWFjIjoiYTk3MTMyN2NmNzM1NGI3ZjkxNTEyMzVkNGRjYWEyNGRjZTA0NjhkOWE4NmEyZDk2MDBlMDIwNWNmNGJhYzY2MCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 8,
+            "harga_pangan": 50000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.531Z",
+            "komoditas": {
+                "nama_komoditas": "Telur Ayam Kampung,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/zdGgmgC6okdRx2UPKcZGu4TalXSytFf4mJuuvgxx.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjB2Q2lBWjVuY2VFTHdmdGhjWndUWlE9PSIsInZhbHVlIjoiajJDUXRSbmxnS2JuVFRGbHVWQ2l0QT09IiwibWFjIjoiZDY5ZjUwNjBmNWExNGExNWViNTUyZTIzNDMyMGNkMjE5NmE0ZGFmZWMyOGI1MjNjYTE4NjA4MmZmZjU3ZWJkYSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 11,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.436Z",
+            "komoditas": {
+                "nama_komoditas": "Tepung Terigu,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/IV2Ceyg0I1x3UHopGWLDM2qWlEX0aSALmZvt5pSr.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkZWczdoSjZHaUhCaFoyNFViUEU2SkE9PSIsInZhbHVlIjoieXZLRVZ2SWI3ZzlLdHlOYXFvbUJ0QT09IiwibWFjIjoiMTQ2Nzk5ZGVkODQ5YTcxOTZiNTU4OWFjMDQ2YzQzYTE1ZGExNTNkNDI4ODQ2YTQ5OTY3MGU2YTEyYjBmOGZiNCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 21,
+            "harga_pangan": 28000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.347Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Putih Honan,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/qw8y1BA0ihpGWDBGf2aykHGqfy012q7dRLbyQuTt.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImRWVHg2eE8rVWpLMk9xeGdWSldBc0E9PSIsInZhbHVlIjoiYUU4STN0Nk8rR29ZMjJ1eVR3YkhzQT09IiwibWFjIjoiNjUzMGI0ZDk0YjY5MzRiNmQyMTE3ZDdkZWRmMzcyZGVjMDRiN2I0YWQ4ZDNhYWE3ZTZkYzFkNTZkOWI5MjljYSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 24,
+            "harga_pangan": 46000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.336Z",
+            "komoditas": {
+                "nama_komoditas": "Ikan Tongkol,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/mvgX58NBuv46vfB6sqZSJfdByU6jd4q3HXirqTWX.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkwvbVNqalllOHc4M29XbzFuUUlYckE9PSIsInZhbHVlIjoiWW5DVkNOa1JETWFGUnlvaHlCcmt3dz09IiwibWFjIjoiNGFhNDM5YjIxMDBiN2Y5MzY0N2ZhNmI1NGQ5MGJiODZiY2UwZjQxMTNkNjczOGNmYTRmNWRlOTcwZTFhZTMyMiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 27,
+            "harga_pangan": 80000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.239Z",
+            "komoditas": {
+                "nama_komoditas": "Udang Basah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/xRKU3kErHn7nKIqXIt0q1V9cHgnv2qMSLnBc7nE6.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InFmWFl0TWJmdFRIRlBiU05tdVFveHc9PSIsInZhbHVlIjoiZU1xUmh5UW9BR2dSUC9GaGgxa2ZSQT09IiwibWFjIjoiZTlmYmZmMWE4M2RkZDMyMzkwYjQwYTkyYTc4YzExZTkxMDkyYWIxYjE5Mjc2N2IyODE1ZGM1ODYxYmFjNDk2MiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 32,
+            "harga_pangan": 6000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.144Z",
+            "komoditas": {
+                "nama_komoditas": "Ketela Pohon,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/MxQr8E7KeoWA1U7DUA4kw6jYdlCX4MNCXaeWzaKc.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjNjWExreUNXaFc5cXlJUUc1OVpLNmc9PSIsInZhbHVlIjoiWWRxTTZWTDdBbHdiSzFRRytTeXlTQT09IiwibWFjIjoiNWUwZTBiZDU0NTE2M2RhOTgzZTU0OTY3MWJmYjEyOWJjNjAzMmIzMTdlZTM3YmQ1NTBjNTkzM2FhZGVjYmFmZSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 36,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.051Z",
+            "komoditas": {
+                "nama_komoditas": "Tomat,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Hf6pMcdFdFn7k8Mf9HqAE4t2SbprfKrVdapsjYmk.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ii90MnVqVjA1cUpxUHdpSlBkMDhUREE9PSIsInZhbHVlIjoiR3ZDN2RyWkk3S0Y0cU9XdVp3ZHhPdz09IiwibWFjIjoiODYyYmYxN2IyMTU3OWI0YTk0ZjhjNmVlYTdiNTdiOTNkZWE0MDgyNGM4OTA1Y2Y2NzMxODhhYWFjYTE3NWM4MiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 37,
+            "harga_pangan": 15000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:24.033Z",
+            "komoditas": {
+                "nama_komoditas": "Kentang Sedang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/U5Gjv052z0TzaKn0zmcqN77EYoAC5qkRhUjc5duz.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkpzUGdEb2JUTzFNWmZRaUFySDNJR2c9PSIsInZhbHVlIjoiWFkvdmVCSEZPUkZmUWVtRmlXWXJaZz09IiwibWFjIjoiNTIwOGUxMDRlOTdmMDljZWE5YmM0ZmMyNjYzMDQzZDczMjA5Y2MzMjM0M2IxYWIxMmE2ZmNiZjI1Y2M1M2RmNCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 38,
+            "harga_pangan": 5000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.942Z",
+            "komoditas": {
+                "nama_komoditas": "Kangkung,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/VJIKq1fPEgtPxLPYrWZTSENvRqVDZJCKgerGeHL9.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlV1OGs0bUVuQ2l1aXNvQmxtcjcwUWc9PSIsInZhbHVlIjoiQStnQnc4Y0RRRm51WVoxYU91eEVQdz09IiwibWFjIjoiMjA0NGY3NTQ0Y2NiODhiN2M5ZjAyOGI3MzIxZTdkZDkyYTAyNzgzNDRjMDgzOGQ0MmZmZWFhZmE0YjRhOTIxYyIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 52,
+            "harga_pangan": 15000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.840Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap DM Delanggu (Premium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/O9piWYp45mgZdlLslrWZUuwt4yAcn1Xl5NASfzhh.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlVERlJKWU5mYjIzTUp0eUZoeG04YXc9PSIsInZhbHVlIjoiTW93UEdzVDZXcUwzZUF3NzEvUi9MQT09IiwibWFjIjoiZDZjMjJjMzcyNzBjNjU2MDhhZmFjODZmMzg2MGIzYzczODVhM2I1YWQ4YmNmZjc1NWJiZjIzNDBkNzAyMDU0ZSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 35,
+            "harga_pangan": 8000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.743Z",
+            "komoditas": {
+                "nama_komoditas": "Sawi Hijau,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/6tLDRo85owKlPhuRHGG51URN3Q2Q0u99LWyTgSJ4.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjJTNGVOaTRFb0V2WUZsWnJNcjFtRmc9PSIsInZhbHVlIjoiZzQrd0Z5NWRLbUQ1dnlGbUNVVVRDZz09IiwibWFjIjoiODA5N2ZkNzQ4NzU4ZWI3ZWIyZjJkYTE3NmFkNzBjNWY2NDYwNzM0MTRjMjg1YjZlZDY0NGVkZDMyZDczY2UxMCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 43,
+            "harga_pangan": 17500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.640Z",
+            "komoditas": {
+                "nama_komoditas": "Gula Pasir Curah, 1kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Dgz9ZYOFD4xB5aLqRpE4pjAVmyUgTt7sXWi96out.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImVVTDBnWEFjK3lranVXVTFIcFhtSFE9PSIsInZhbHVlIjoiTnlnU1VTVnpReGo5MlhRMU4vSlNGZz09IiwibWFjIjoiZjliMTU5MDA2MGYyYTRkNTk3YTcwOTg4YjcwZTZhOTFhZTU3MDFlNjgzMzFhNmQ3MGRhOGE5OGQ1MmZlZTQ1YiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 39,
+            "harga_pangan": 10000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.540Z",
+            "komoditas": {
+                "nama_komoditas": "Kacang Panjang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Jcs7OKDqb3SbbYCgikCr6PJMXdQrBKgOyrJcw7Zs.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IitoRGZwZVBtQzFzQnpUZHhaZkdNNFE9PSIsInZhbHVlIjoia1B5TTV4cVBqendIdXRhWDV6MVQ4dz09IiwibWFjIjoiY2IxN2M1N2VlYTI0OTlmN2ZkOTBkOTBiNzBjYmVmNDdmMzQ4YzhkZjIwNzhlNzUyMDJjYjUxY2IyYmI5Nzc4YiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 48,
+            "harga_pangan": 12500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.344Z",
+            "komoditas": {
+                "nama_komoditas": "Beras SPHP Bulog, 1 Kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/zls9amBudtXC1nLRAsZjX0kHgpL5RtioApsCAWW0.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImRDczlWTHVsNUtZYmZUS2xYeU9WS3c9PSIsInZhbHVlIjoiek1yeTgrQXRjU3hRNjlyZVppRWhUZz09IiwibWFjIjoiZjJjY2RmZTI0NmRjZWJmNzZlNjM4MTMwZWU1YmEzMGYzOTFkODc2NDZhMDI5MjgyNzAwMmNiYTEzMjg2YTBlOCIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 56,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.237Z",
+            "komoditas": {
+                "nama_komoditas": "Kedelai Lokal,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/2mLcYTMt3ABXzxsiW03gUa7Ch7v4o2j4wpLfaHKg.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Im5keUp4MjJCY1JRQXVtQzBCWFkrSXc9PSIsInZhbHVlIjoiQWJGaXdremNac29CU09ybUU4MEFqdz09IiwibWFjIjoiYTc4Yjg0NGFlNGE0YTk3NmE1YTE0ODE0MmNjOTU1MDA4YzhiMDAwODZkYWYzMjIwZjA4MDFmNWIxNGIzYjM1YSIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 45,
+            "harga_pangan": 19500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:23.037Z",
+            "komoditas": {
+                "nama_komoditas": "Minyak Goreng Curah,1 lt",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/H3W5PPQUusX2K0L4ZywbhOWlWFVHJwKqQCvY9hwu.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Im5jd1FRQTBNMHFFZU5KSi9MZURLL2c9PSIsInZhbHVlIjoiZHFXSHNJbkxYNHpzdzlXOFFuRUcrQT09IiwibWFjIjoiY2M5MTUwZDViNTYzNjYxMTg0Yzk2NGQxNmRlMDMwZTIyODU5YWU0OTllYzMyZGVjMmJlNzM4ZTBjMTNkOGUzMiIsInRhZyI6IiJ9",
+            "id_pasar": 1,
+            "id_komoditas": 18,
+            "harga_pangan": 50000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:22.935Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Rawit Hijau,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/ps1XrMV26QDDJxXoUWHmvSrM8JIttEEyRiApR6bY.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Beringharjo",
+                "alamat_pasar": "Jl. Margo Mulyo No.16, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        }
+    ]
+}

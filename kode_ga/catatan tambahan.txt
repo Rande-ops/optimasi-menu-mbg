@@ -1,0 +1,9 @@
+- tambahkan input parameter nama pasar dalam bentuk menu drop down (semua,list pasar dari dataset), 
+- fitur download resep
+- untuk daftar belanja bahan tambahkan info sumber nama pasar.
+- urutan hari di legenda grafik gizi masih alfabetis (Jumat dulu), belum Senin–Jumat.
+-tambahkan warna pada cell table angka gizi lengkap, hijau untuk sesuai target, kuning mendekati target , merah jauh dari target.
+- tambahkan panduan untuk pengaturan GA dan input parameter (disertai dengan penjelasan ringkas yang mudah dimengerti oleh orang awam).
+- berikan 5 kombinasi opsi menu perminggu (jadi setiap minggu menunya beda2 setiap harinya).
+-default temanya "light"
+-untuk table freeze kolom dan baris pertama (responsive)

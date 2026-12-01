@@ -1,0 +1,24 @@
+# Tema "merah putih": warna bendera dan seragam SD, kertas buku tulis sebagai latar.
+[theme]
+base = "light"
+primaryColor = "#C8102E"
+backgroundColor = "#FFFDF8"
+secondaryBackgroundColor = "#FBF1E6"
+textColor = "#1E2330"
+linkColor = "#A50D26"
+borderColor = "#EADFD2"
+dataframeHeaderBackgroundColor = "#FBF1E6"
+baseRadius = "0.7rem"
+showWidgetBorder = true
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+headingFont = "Baloo 2:https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap"
+headingFontWeights = [800, 700, 700, 700, 700, 700]
+chartCategoricalColors = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FBF1E6"
+borderColor = "#EADFD2"
+
+[browser]
+gatherUsageStats = false

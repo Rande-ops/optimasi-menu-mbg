@@ -1,0 +1,75 @@
+{
+  "keterangan": "Input default: SD kelas 1-3 (7-9 tahun). Target = 30-35% AKG Permenkes 28/2019; anggaran bahan baku BGN.",
+  "jumlah_porsi": 3000,
+  "harga_per_porsi": 8000,
+  "target_gizi": {
+    "energi": {
+      "min": 495,
+      "maks": 577.5,
+      "satuan": "kkal"
+    },
+    "protein": {
+      "min": 12,
+      "maks": null,
+      "satuan": "g"
+    },
+    "lemak": {
+      "min": 16.5,
+      "maks": 19.3,
+      "satuan": "g"
+    },
+    "karbohidrat": {
+      "min": 75,
+      "maks": null,
+      "satuan": "g"
+    },
+    "serat": {
+      "min": 6.9,
+      "maks": null,
+      "satuan": "g"
+    },
+    "zat_besi": {
+      "min": 3,
+      "maks": null,
+      "satuan": "mg"
+    },
+    "kalsium": {
+      "min": 300,
+      "maks": null,
+      "satuan": "mg"
+    }
+  },
+  "faktor_porsi": "auto",
+  "ga": {
+    "populasi": 100,
+    "generasi": 300,
+    "henti_tanpa_perbaikan": 50,
+    "epsilon": 0.0001,
+    "tournament_k": 3,
+    "p_crossover": 0.8,
+    "p_mutasi": 0.04,
+    "elitisme": 2,
+    "jenis_crossover": "per_hari",
+    "seed": 42
+  },
+  "bobot": {
+    "w_B": 100,
+    "w_G": 50,
+    "w_U": 20,
+    "w_M": 10,
+    "w_V": 5,
+    "w_R": 5,
+    "w_W": 0.5
+  },
+  "penalti_kelompok": {
+    "pati": 2,
+    "olahan_kedelai": 1,
+    "gorengan": 1
+  },
+  "penalti_ulang": {
+    "1": 3,
+    "2": 2.5,
+    "3": 1.8,
+    "4": 1
+  }
+}

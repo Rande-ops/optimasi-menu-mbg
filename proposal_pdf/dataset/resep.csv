@@ -1,0 +1,64 @@
+id,nama,komponen,bahan_utama,cara_masak,label_kelompok,biaya_bumbu,sumber_bumbu,sumber_resep
+P01,Nasi putih,pokok,beras,rebus,pati,0,-,kurasi
+P02,Nasi putih porsi besar,pokok,beras,rebus,pati,0,-,kurasi
+P03,Nasi jagung,pokok,beras,rebus,pati,0,-,kurasi
+P04,Nasi kuning,pokok,beras,rebus,pati,300,sintetis,kurasi
+P05,Kentang rebus,pokok,kentang,rebus,pati,0,-,kurasi
+H01,Ayam goreng lengkuas,hewani,ayam,goreng,gorengan,500,sintetis,Cookpad
+H02,Ayam kecap,hewani,ayam,tumis,,400,sintetis,Cookpad
+H03,Opor ayam,hewani,ayam,rebus,,500,sintetis,Cookpad
+H04,Ayam bumbu kuning,hewani,ayam,rebus,,500,sintetis,Cookpad
+H05,Telur dadar,hewani,telur,goreng,gorengan,300,sintetis,Cookpad
+H06,Telur ceplok kecap,hewani,telur,goreng,gorengan,300,sintetis,Cookpad
+H07,Telur bumbu bali,hewani,telur,tumis,,500,sintetis,Cookpad
+H08,Pindang telur,hewani,telur,rebus,,500,sintetis,Cookpad
+H09,Orak-arik telur wortel,hewani,telur,tumis,,300,sintetis,Cookpad
+H10,Pindang bandeng,hewani,bandeng,rebus,,500,sintetis,Cookpad
+H11,Tongkol suwir kecap,hewani,tongkol,tumis,,400,sintetis,Cookpad
+H12,Ikan kembung goreng,hewani,kembung,goreng,gorengan,300,sintetis,Cookpad
+H13,Udang goreng tepung,hewani,udang,goreng,gorengan,300,sintetis,Cookpad
+N01,Tempe bacem,nabati,tempe,bacem,olahan_kedelai,500,sintetis,Cookpad
+N02,Tempe goreng tepung,nabati,tempe,goreng,olahan_kedelai;gorengan,300,sintetis,Cookpad
+N03,Orek tempe,nabati,tempe,tumis,olahan_kedelai,400,sintetis,Cookpad
+N04,Perkedel tempe,nabati,tempe,goreng,olahan_kedelai;gorengan,300,sintetis,Cookpad
+N05,Tumis tempe kacang panjang,nabati,tempe,tumis,olahan_kedelai,400,sintetis,Cookpad
+N06,Tahu bacem,nabati,tahu,bacem,olahan_kedelai,500,sintetis,Cookpad
+N07,Tahu goreng,nabati,tahu,goreng,olahan_kedelai;gorengan,300,sintetis,Cookpad
+N08,Pepes tahu,nabati,tahu,kukus,olahan_kedelai,500,sintetis,Cookpad
+N09,Perkedel tahu,nabati,tahu,goreng,olahan_kedelai;gorengan,300,sintetis,Cookpad
+N10,Tahu kecap,nabati,tahu,tumis,olahan_kedelai,400,sintetis,Cookpad
+S01,Sayur sop,sayur,wortel,rebus,,300,sintetis,kurasi
+S02,Sayur bening bayam,sayur,bayam,rebus,,300,sintetis,kurasi
+S03,Sayur asem,sayur,labu_siam,rebus,,400,sintetis,kurasi
+S04,Kangkung tumis,sayur,kangkung,tumis,,300,sintetis,kurasi
+S05,Tumis kacang panjang wortel,sayur,kacang_panjang,tumis,,300,sintetis,kurasi
+S06,Capcay sederhana,sayur,kol,tumis,,400,sintetis,kurasi
+S07,Tumis buncis wortel,sayur,buncis,tumis,,300,sintetis,kurasi
+S08,Sayur lodeh labu siam,sayur,labu_siam,rebus,,400,sintetis,kurasi
+S09,Oseng sawi,sayur,sawi,tumis,,300,sintetis,kurasi
+S10,Lalapan ketimun tomat,sayur,ketimun,mentah,,300,sintetis,kurasi
+F01,Pisang,buah,pisang,mentah,,0,-,kurasi
+F02,Pepaya,buah,pepaya,mentah,,0,-,kurasi
+F03,Jeruk,buah,jeruk,mentah,,0,-,kurasi
+F04,Melon,buah,melon,mentah,,0,-,kurasi
+F05,Semangka,buah,semangka,mentah,,0,-,kurasi
+F06,Salak,buah,salak,mentah,,0,-,kurasi
+F07,Apel,buah,apel,mentah,,0,-,kurasi
+P06,Singkong rebus,pokok,singkong,rebus,pati,0,-,kurasi
+P07,Ubi jalar kukus,pokok,ubi_jalar,kukus,pati,0,-,kurasi
+H14,Sop ayam,hewani,ayam,rebus,,400,sintetis,Cookpad
+H15,Semur telur,hewani,telur,rebus,,500,sintetis,Cookpad
+H16,Teri goreng kacang,hewani,teri,goreng,gorengan,300,sintetis,Cookpad
+H17,Tongkol bumbu kuning,hewani,tongkol,rebus,,500,sintetis,Cookpad
+H18,Pepes ikan kembung,hewani,kembung,kukus,,500,sintetis,Cookpad
+N11,Tahu isi sayur,nabati,tahu,goreng,olahan_kedelai;gorengan,300,sintetis,Cookpad
+N12,Semur tahu,nabati,tahu,rebus,olahan_kedelai,400,sintetis,Cookpad
+N13,Kering tempe kacang,nabati,tempe,goreng,olahan_kedelai;gorengan,400,sintetis,Cookpad
+N14,Tempe bumbu kuning,nabati,tempe,rebus,olahan_kedelai,400,sintetis,Cookpad
+N15,Bubur kacang hijau,nabati,kacang_hijau,rebus,,300,sintetis,kurasi
+S11,Sayur daun singkong santan,sayur,daun_singkong,rebus,,400,sintetis,kurasi
+S12,Sayur bayam jagung,sayur,bayam,rebus,,300,sintetis,kurasi
+S13,Pecel sayur,sayur,bayam,rebus,,500,sintetis,kurasi
+S14,Sup sawi wortel,sayur,sawi,rebus,,300,sintetis,kurasi
+S15,Tumis labu siam wortel,sayur,labu_siam,tumis,,300,sintetis,kurasi
+F08,Nanas,buah,nanas,mentah,,0,-,kurasi

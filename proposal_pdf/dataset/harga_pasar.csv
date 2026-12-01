@@ -1,0 +1,310 @@
+id_bahan,pasar,wilayah,tanggal,harga_per_kg,n_obs
+beras,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,13000,2
+kentang,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,15000,1
+terigu,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,12000,1
+ayam,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,38000,1
+telur,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,25000,1
+bandeng,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,44700,1
+tongkol,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,46000,1
+udang,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,80000,1
+tempe,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,15000,1
+tahu,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,9000,1
+kangkung,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,5000,1
+sawi,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,8000,1
+kacang_panjang,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,10000,1
+tomat,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,12000,1
+ketimun,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,12000,1
+pisang,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,15000,1
+jeruk,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,17000,1
+minyak,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,15700,1
+gula_pasir,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,17500,1
+kacang_hijau,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,26000,1
+kacang_tanah,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,38000,1
+teri,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,40000,1
+singkong,Pasar Beringharjo,Kota Yogyakarta,29 Okt 2026,6000,1
+beras,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,14250,2
+kentang,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,17000,1
+terigu,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,12000,1
+ayam,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,38000,1
+telur,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,25000,1
+bandeng,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,36000,1
+tongkol,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,35000,1
+udang,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,75000,1
+tempe,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,15000,1
+tahu,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,11000,1
+kangkung,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,7000,1
+sawi,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,6000,1
+kacang_panjang,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,13000,1
+tomat,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,16000,1
+ketimun,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,10000,1
+pisang,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,17000,1
+jeruk,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,25000,1
+minyak,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,15700,1
+gula_pasir,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,17500,1
+kacang_hijau,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,25000,1
+kacang_tanah,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,33000,1
+teri,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,55000,1
+singkong,Pasar Prawirotaman,Kota Yogyakarta,29 Okt 2026,6000,1
+beras,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,13800,5
+jagung,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+kentang,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,17000,5
+terigu,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,12500,15
+ayam,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,39000,5
+telur,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,25000,5
+bandeng,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,45000,5
+tongkol,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,40000,5
+kembung,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,45000,5
+udang,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,90000,5
+tempe,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+tahu,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,13500,5
+kangkung,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+sawi,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+kol,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,11000,5
+wortel,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+buncis,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+kacang_panjang,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+tomat,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+ketimun,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+pisang,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+pepaya,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+jeruk,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,16000,5
+melon,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+salak,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+apel,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,25000,5
+minyak,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15500,5
+gula_jawa,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,25000,5
+gula_pasir,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,18500,5
+kacang_hijau,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,29500,5
+kacang_tanah,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,35000,5
+teri,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,63000,5
+singkong,Pasar Cebongan,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+beras,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,14000,5
+jagung,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,8500,5
+kentang,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,17000,5
+terigu,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,15
+ayam,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,38000,5
+telur,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,24000,5
+bandeng,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,48000,5
+tongkol,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,42000,5
+kembung,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,50000,5
+udang,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,85000,5
+tempe,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,14000,5
+tahu,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+kangkung,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+sawi,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+kol,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+wortel,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+buncis,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+kacang_panjang,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+tomat,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+ketimun,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+pisang,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+pepaya,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+jeruk,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+melon,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+salak,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,6000,5
+apel,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,24000,5
+minyak,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,15700,5
+gula_jawa,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,26000,5
+gula_pasir,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+kacang_hijau,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,28000,5
+kacang_tanah,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,42000,5
+teri,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,55000,5
+singkong,Pasar Gamping,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+beras,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,14500,5
+jagung,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,9000,5
+kentang,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,17000,5
+terigu,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,12750,10
+ayam,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,38000,5
+telur,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,24000,5
+bandeng,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,45000,5
+tongkol,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,43000,5
+kembung,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,45000,5
+udang,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,90000,5
+tempe,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,12600,5
+tahu,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+kangkung,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+sawi,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+kol,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,9000,5
+wortel,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+buncis,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,17000,5
+kacang_panjang,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+tomat,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+ketimun,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+pisang,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+pepaya,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+jeruk,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+melon,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+salak,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+apel,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+minyak,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,22000,5
+gula_jawa,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+gula_pasir,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+kacang_hijau,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,30000,5
+kacang_tanah,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,43000,5
+teri,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,75000,5
+singkong,Pasar Gentan,Kabupaten Sleman,29 Okt - 2 Nov 2026,6500,5
+beras,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+jagung,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,8500,5
+kentang,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,16000,5
+terigu,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,10
+ayam,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,37000,5
+telur,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,25000,5
+bandeng,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,45000,5
+tongkol,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,45000,5
+kembung,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,50000,5
+udang,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,88000,5
+tempe,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+tahu,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,11000,5
+kangkung,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,6000,5
+sawi,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+kol,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+wortel,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+buncis,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+kacang_panjang,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+tomat,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+ketimun,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+pisang,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+pepaya,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,9000,5
+jeruk,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+melon,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+salak,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+apel,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+minyak,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,15700,5
+gula_jawa,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+gula_pasir,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+kacang_hijau,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,29000,5
+kacang_tanah,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,40000,5
+teri,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,55000,5
+singkong,Pasar Godean,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+beras,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+jagung,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+kentang,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,16000,5
+terigu,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,15
+ayam,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,35000,5
+telur,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,24000,5
+bandeng,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,38000,5
+tongkol,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,40000,5
+kembung,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,45000,5
+udang,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,80000,5
+tempe,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+tahu,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,9000,5
+kangkung,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+sawi,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+kol,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+wortel,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+buncis,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+kacang_panjang,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+tomat,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+ketimun,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+pisang,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+pepaya,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,9000,5
+jeruk,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,22000,5
+melon,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+salak,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+apel,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+minyak,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,15700,5
+gula_jawa,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,24000,5
+gula_pasir,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+kacang_hijau,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,30000,5
+kacang_tanah,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,43000,5
+teri,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,55000,5
+singkong,Pasar Pakem,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+beras,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+jagung,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,8500,5
+kentang,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+terigu,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,13250,10
+ayam,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,37000,5
+telur,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,22000,5
+bandeng,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,40000,5
+tongkol,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,40000,5
+kembung,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,54000,5
+udang,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,90000,5
+tempe,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,13600,5
+tahu,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+kangkung,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+sawi,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+kol,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,9000,5
+wortel,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+buncis,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+kacang_panjang,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+tomat,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+ketimun,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+pisang,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+pepaya,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+jeruk,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,17000,5
+melon,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+salak,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+apel,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,25000,5
+minyak,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,15700,5
+gula_jawa,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,27000,5
+gula_pasir,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,19000,5
+kacang_hijau,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,30000,5
+kacang_tanah,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,43000,5
+teri,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,55000,5
+singkong,Pasar Prambanan,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+beras,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,14000,5
+kentang,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+terigu,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,12250,10
+ayam,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,35000,5
+telur,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,22500,5
+bandeng,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,36000,5
+tongkol,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,40000,5
+kembung,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,44000,5
+udang,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,75000,5
+tempe,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,14000,5
+tahu,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+kangkung,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,7500,5
+sawi,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,7500,5
+kol,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+wortel,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+buncis,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,20000,5
+kacang_panjang,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+tomat,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+ketimun,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+pisang,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,5
+pepaya,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+jeruk,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+melon,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,18000,5
+salak,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,10000,5
+apel,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,30000,5
+minyak,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,15500,5
+gula_jawa,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,24000,5
+gula_pasir,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,16500,5
+kacang_hijau,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,24500,5
+kacang_tanah,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,42000,5
+teri,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,50000,5
+singkong,Pasar Sleman,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+beras,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,13800,5
+jagung,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+kentang,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,17000,5
+terigu,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,13000,15
+ayam,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,36000,5
+telur,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,22500,5
+bandeng,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,42000,5
+tongkol,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,35000,5
+kembung,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,36000,5
+udang,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,72000,5
+tempe,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+tahu,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,12000,5
+kangkung,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+sawi,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+kol,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,9000,5
+wortel,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,16000,5
+buncis,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,21000,5
+kacang_panjang,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,8000,5
+tomat,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,16000,5
+ketimun,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,14000,5
+pisang,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+pepaya,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,5000,5
+jeruk,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+melon,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,15000,5
+salak,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,7000,5
+apel,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,25000,5
+minyak,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,15500,5
+gula_jawa,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,25000,5
+gula_pasir,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,17500,5
+kacang_hijau,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,28000,5
+kacang_tanah,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,36000,5
+teri,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,70008,5
+singkong,Pasar Tempel,Kabupaten Sleman,29 Okt - 2 Nov 2026,4000,5

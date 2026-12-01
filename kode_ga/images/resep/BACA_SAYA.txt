@@ -1,0 +1,21 @@
+Foto hidangan (opsional) untuk dashboard.
+
+Simpan satu foto per resep dengan nama file = ID resep di resep.csv, contoh:
+  N01.jpg  -> Tempe bacem
+  H05.png  -> Telur dadar
+  S02.webp -> Sayur bening bayam
+Format: .jpg, .jpeg, .png, atau .webp. Ukuran disarankan sekitar 600 x 600 piksel (di bawah 200 KB) agar dashboard tetap cepat.
+
+Pakai foto milik sendiri (misalnya foto menu dari dapur SPPG) atau foto berlisensi bebas
+(Wikimedia Commons, Unsplash, Pexels), dan catat sumbernya. Jangan mengambil foto dari Cookpad,
+situs berita, atau media sosial tanpa izin.
+
+Resep tanpa foto otomatis ditampilkan sebagai sekat ompreng berwarna.
+
+Ilustrasi AI
+- Sudah ada (dibuat dengan Canva AI): P01, P02, P03, N01.
+- Daftar prompt untuk semua resep ada di prompt_ilustrasi.csv. Pakai prompt yang sama persis agar gayanya seragam
+  (tampak atas, latar abu-abu hangat polos, tanpa teks). Buat persegi (1:1), lalu simpan sebagai <ID>.jpg di folder ini.
+- Periksa setiap hasil: satu gambar harus berisi satu hidangan saja. Gambar yang berisi banyak lauk (misalnya nasi
+  kuning lengkap dengan ayam dan sambal) akan menyesatkan karena satu sekat ompreng hanya berisi satu komponen.
+- Di presentasi, sebutkan bahwa gambar menu adalah ilustrasi AI, bukan foto porsi sebenarnya.

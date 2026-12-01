@@ -1,0 +1,43 @@
+kelompok,eksperimen,A,B,metrik,median_A,median_B,U,p_value,effect_size_r,signifikan
+kelas1_3,utama,GA,random search,F,22.2607,46.568,0.0,0.0,0.858,ya
+kelas1_3,crossover,per hari,per gen,F,22.2607,22.2492,442.0,0.911709,0.014,tidak
+kelas1_3,penalti,kuadrat,linear,skor_pelanggaran,0.0653,0.0037,785.0,1e-06,0.64,ya
+kelas1_3,penalti,kuadrat,linear,biaya_rata,7362.58,7372.24,422.0,0.684323,0.052,tidak
+kelas1_3,penalti,kuadrat,linear,hari_layak,2.0,4.0,86.5,0.0,0.709,ya
+kelas1_3,sensitivitas,dasar,"anggaran turun 12,5%",biaya_rata,7362.58,7209.97,736.0,2.4e-05,0.545,ya
+kelas1_3,sensitivitas,dasar,"anggaran turun 12,5%",skor_pelanggaran,0.0653,0.3912,11.0,0.0,0.837,ya
+kelas1_3,sensitivitas,dasar,harga sintetis +20%,biaya_rata,7362.58,7632.081,31.0,0.0,0.799,ya
+kelas1_3,sensitivitas,dasar,harga sintetis +20%,skor_pelanggaran,0.0653,0.1488,249.0,0.003034,0.383,ya
+kelas1_3,sensitivitas,dasar,harga sintetis -20%,biaya_rata,7362.58,7062.363,889.0,0.0,0.837,ya
+kelas1_3,sensitivitas,dasar,harga sintetis -20%,skor_pelanggaran,0.0653,0.0625,504.0,0.428963,0.102,tidak
+kelas1_3,sensitivitas,dasar,harga telur dan ayam +20%,biaya_rata,7362.58,7399.727,324.0,0.063533,0.24,tidak
+kelas1_3,sensitivitas,dasar,harga telur dan ayam +20%,skor_pelanggaran,0.0653,0.0767,409.0,0.549327,0.077,tidak
+kelas1_3,sensitivitas,dasar,w_G x0.5,biaya_rata,7362.58,7310.82,488.0,0.579294,0.072,tidak
+kelas1_3,sensitivitas,dasar,w_G x0.5,skor_pelanggaran,0.0653,0.0727,460.0,0.888303,0.018,tidak
+kelas1_3,sensitivitas,dasar,w_G x2,biaya_rata,7362.58,7384.55,351.0,0.145319,0.188,tidak
+kelas1_3,sensitivitas,dasar,w_G x2,skor_pelanggaran,0.0653,0.1108,328.0,0.072446,0.232,tidak
+kelas1_3,sensitivitas,dasar,w_R x0.5,biaya_rata,7362.58,7350.65,469.0,0.78446,0.035,tidak
+kelas1_3,sensitivitas,dasar,w_R x0.5,skor_pelanggaran,0.0653,0.0719,445.5,0.952842,0.008,tidak
+kelas1_3,sensitivitas,dasar,w_R x2,biaya_rata,7362.58,7420.22,297.0,0.024157,0.291,ya
+kelas1_3,sensitivitas,dasar,w_R x2,skor_pelanggaran,0.0653,0.0951,367.0,0.222573,0.157,tidak
+kelas4_6,utama,GA,random search,F,22.0197,42.3771,0.0,0.0,0.858,ya
+kelas4_6,crossover,per hari,per gen,F,22.0197,21.9934,446.0,0.958731,0.007,tidak
+kelas4_6,penalti,kuadrat,linear,skor_pelanggaran,0.0676,0.008,826.5,0.0,0.719,ya
+kelas4_6,penalti,kuadrat,linear,biaya_rata,8723.0497,8995.8598,207.0,0.000337,0.463,ya
+kelas4_6,penalti,kuadrat,linear,hari_layak,2.0,4.0,53.0,0.0,0.781,ya
+kelas4_6,sensitivitas,dasar,"anggaran turun 12,5%",biaya_rata,8723.0497,8572.8298,649.0,0.003338,0.379,ya
+kelas4_6,sensitivitas,dasar,"anggaran turun 12,5%",skor_pelanggaran,0.0676,0.1794,40.0,0.0,0.782,ya
+kelas4_6,sensitivitas,dasar,harga sintetis +20%,biaya_rata,8723.0497,9058.2086,40.0,0.0,0.782,ya
+kelas4_6,sensitivitas,dasar,harga sintetis +20%,skor_pelanggaran,0.0676,0.0887,346.0,0.12597,0.198,tidak
+kelas4_6,sensitivitas,dasar,harga sintetis -20%,biaya_rata,8723.0497,8324.7997,871.0,0.0,0.803,ya
+kelas4_6,sensitivitas,dasar,harga sintetis -20%,skor_pelanggaran,0.0676,0.055,549.0,0.145319,0.188,tidak
+kelas4_6,sensitivitas,dasar,harga telur dan ayam +20%,biaya_rata,8723.0497,8752.6889,317.0,0.050117,0.253,tidak
+kelas4_6,sensitivitas,dasar,harga telur dan ayam +20%,skor_pelanggaran,0.0676,0.0732,426.0,0.728265,0.045,tidak
+kelas4_6,sensitivitas,dasar,w_G x0.5,biaya_rata,8723.0497,8684.2218,469.0,0.784457,0.035,tidak
+kelas4_6,sensitivitas,dasar,w_G x0.5,skor_pelanggaran,0.0676,0.0963,331.0,0.079782,0.226,tidak
+kelas4_6,sensitivitas,dasar,w_G x2,biaya_rata,8723.0497,8780.97,355.0,0.162369,0.18,tidak
+kelas4_6,sensitivitas,dasar,w_G x2,skor_pelanggaran,0.0676,0.0623,468.0,0.795846,0.033,tidak
+kelas4_6,sensitivitas,dasar,w_R x0.5,biaya_rata,8723.0497,8723.0497,454.0,0.958731,0.007,tidak
+kelas4_6,sensitivitas,dasar,w_R x0.5,skor_pelanggaran,0.0676,0.0612,495.0,0.510598,0.085,tidak
+kelas4_6,sensitivitas,dasar,w_R x2,biaya_rata,8723.0497,8764.8217,325.0,0.065668,0.238,tidak
+kelas4_6,sensitivitas,dasar,w_R x2,skor_pelanggaran,0.0676,0.0794,399.0,0.455297,0.096,tidak

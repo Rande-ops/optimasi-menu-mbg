@@ -1,0 +1,1557 @@
+{
+    "tgl_terakhir_verif": "2026-10-29T07:07:43.013Z",
+    "recordsTotal": 50,
+    "recordsFiltered": 50,
+    "data": [
+        {
+            "id_harga_pangan": "eyJpdiI6InI5RGVCK3g2d2NOa2JkSUxiVXlUclE9PSIsInZhbHVlIjoicTZWckk5MUZrbGF3akdib2tJMWhMUT09IiwibWFjIjoiZmQzZGMzZGMzYTMyZWNhN2NlNjZjZmU1ZWUxMTBjMzM3ZTc3YTFlODM1NDMzZTJkNDk5NzQ4Y2JhMDk5Zjg2ZCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 46,
+            "harga_pangan": 23000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:42.013Z",
+            "komoditas": {
+                "nama_komoditas": "Minyak Goreng Kemasan Premium,1 lt",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/36lni98yQjZ3yTjXsi2QpqJGdjeSPyMbFgWjj6Gi.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImVrVGxjRlBtZy9qSDYycjVIWW13ZXc9PSIsInZhbHVlIjoiZlNJNnBPaVFlY2JlT21zN3ErU1duQT09IiwibWFjIjoiMjY5ODlhOGVjOTQzNjhkNmUxNjEzZGMzY2YxMTU2YmUyOTMwMjk4MTFiNDBmZmUxMzQ4ZDYzMzRlMjE2YjVhOCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 47,
+            "harga_pangan": 15700,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.832Z",
+            "komoditas": {
+                "nama_komoditas": "Minyakita,1 lt",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/b1mn1dGwJTkO0xx3zQg5ydHvP0Pkmnj8HS9ePVr9.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImI3UFRpeE52ME9XTVc4eG03bUg5cHc9PSIsInZhbHVlIjoibmhpU1plWW4wSW5PZGFvRnpEMGYwUT09IiwibWFjIjoiOWUzOTcwYjQ1MzQ1MGJlYmI5OWE3ODgxNjk1NmNlNjYzMTYyYmUxMGJmM2RjYTgwMzY1MGZmOTI4MmZiOGFlZSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 7,
+            "harga_pangan": 25000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.816Z",
+            "komoditas": {
+                "nama_komoditas": "Telur Ayam Ras,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/9UWJKvqt5DXjdl53cJw9tL0lpTPk2gl1Em7xAgWR.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InlqcUhqeEVDcUdCWlIySURFbXJSUlE9PSIsInZhbHVlIjoiYU4wVHdOU0JQcllUNElRTG1yMnBrZz09IiwibWFjIjoiOTIwZjUwZDhhMmE4OTAwMmQ3MjY2OGM2YmMyMzc5ZDMzZmUyZWE5YWRjMDBiZjNiOGFkZWU1YjcxMTc2M2QyOCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 31,
+            "harga_pangan": 25000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.712Z",
+            "komoditas": {
+                "nama_komoditas": "Kacang Hijau,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/r3FWrC6o9cYEeYYvkxI1zjM5lfHICPnVfKAQ2UFG.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImVHeDQrRm9Cd0Z6aFhmckNrK1oyNHc9PSIsInZhbHVlIjoiRWtxcGEzU3lPMEQ3cllqS20zcUpQQT09IiwibWFjIjoiMzg1OGEzNmMwNTRjNTMyZWEzMWQ4NDJkODk1NmRmZWFhNTU0MDBhYjJlN2E3ODE2NWY1MWI5OGI5NTUzMWI4ZiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 22,
+            "harga_pangan": 38000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.617Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Putih Kating,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/yyAfDFQddopCfIvOHtTRpCqyXOThe9VG3KvuLUYm.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkxKUWJYVWVvVDFWMUtUMnViRnpSYlE9PSIsInZhbHVlIjoiRXlJZDJBNy93MlJtbzY4TmFxOG5nUT09IiwibWFjIjoiYzM5YTJmODM5ZmFkNTM5ZTNmMjIzMzc1OWRlNDkwMTkzYTE3ODBhNDM3MThjMGIyMjRiMWU3ZDI3OTEwNzZjNiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 28,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.519Z",
+            "komoditas": {
+                "nama_komoditas": "Garam Halus,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/WpredmRVtUEuOQlIyRghpVARwPb0bbX9jbGuQjFI.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Imk0TmZqZTd0ZjY2TGZwdHVhMGx0eXc9PSIsInZhbHVlIjoiVUdLQ3M2UlRYTHJFbW5aV0dPOEhKZz09IiwibWFjIjoiNGRmNTIzNTRmMjBmYjA2NDJlOTcyYjE4NzY0OGFkMTkwZmU5ZDkyODRmNDg5N2U3NjIxNjQwNDkxZmQ5MjE3YSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 1,
+            "harga_pangan": 155000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.414Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Paha Depan,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Nw2Miy66cbf4kvj2iWMgrbF5SvALVcgkhhfN4VIt.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkJ5WU9UWXVRNjJsOVZyWlh3RytvK1E9PSIsInZhbHVlIjoiWnhDMm9ESTFqRHNLWmlpL0gxWnVDQT09IiwibWFjIjoiOTRhNzYxODE0Y2VkNTUzNmE5OWZjMDE1OWQ2ZDIxMjY3YzRjMWZmZjFkMDQ0ODVjOTcwNTVlZWZlZmI5NDcxOSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 2,
+            "harga_pangan": 155000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.235Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Paha Belakang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/cc8iUEqXCWW734JOKHiuOQ8pZAgApChrBitGnPyl.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ik85SUtqWlhzWEFIN1lYalJWcHZrNEE9PSIsInZhbHVlIjoiTmVLRzNlbXZ1NHlxdnM1QTdoci9adz09IiwibWFjIjoiZTU4MzJjMzU2NjMyMDdkZjNlOTg2M2VjZjAzNTU2ZDM5MjZjYjMxZjAyMGZjMTA1ZTEzMjk5ZTM1OGVmY2ZjNCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 30,
+            "harga_pangan": 33000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.216Z",
+            "komoditas": {
+                "nama_komoditas": "Kacang Tanah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/QsdZqVOTQ6hnb3qDpmzOZRWSHfAwPPzM7Sk7C7ix.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ii9Sa2M5RTRHM1hzV3p0NHJUdzVyNXc9PSIsInZhbHVlIjoiUkJpQ3A0UzRrQk1ScVRMVG1oN1dRZz09IiwibWFjIjoiYTMzOThkMGMwM2E0NWZjNTJjMGZlNDcwMWViMzMxM2NlY2Y1ODFlZmY3NTRkODg5OTk3OWJjY2E2YjNkYTZlOSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 6,
+            "harga_pangan": 125000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:41.112Z",
+            "komoditas": {
+                "nama_komoditas": "Ayam Kampung Utuh,1 ekor",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/xQxTREQLy6eLFirCHPr4R5OPkQIv7Mh1owmdZs8q.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjRibjlWVndYNWx3T2hhODU1YmJYMXc9PSIsInZhbHVlIjoidzY0SlFOV2g0WFRZWnVQSzVyRnVqQT09IiwibWFjIjoiMTAxYjU0YTdjZGVjZGUyNGI2MmVhOWM5MjljODk4MWE0YWRkOTRiYTAzM2JjMDY5YzZmZGQ2Y2Y2NTFjMTkzOSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 23,
+            "harga_pangan": 55000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.912Z",
+            "komoditas": {
+                "nama_komoditas": "Ikan Teri,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/qlXdER4oVYnevEXPDJp006hhROOtw87t0JC6uJHE.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlhGOUI1WFp1VzJKd0ladWdianlNRlE9PSIsInZhbHVlIjoiNEo2SGlBR29xTDFDc29BVWl5WDVHdz09IiwibWFjIjoiYmJhMGQ3MzRjMDQwZjFjOGI5M2YyZTEyMzg3ZWJjZmRjMTdjYjlkMzA1YzJmNjU3M2Y5YTMyY2EyMTFkYzg3ZiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 25,
+            "harga_pangan": 36000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.821Z",
+            "komoditas": {
+                "nama_komoditas": "Ikan Bandeng,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/csaMa6gN5mt4TQFOdkdbsZdCUPweKHU4K6sqicBJ.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImJKM0lydkIwVmJRdUF3UTltMW1JMUE9PSIsInZhbHVlIjoiUGlnRnhIRmRlZDVtaWNDNnlaNi9lZz09IiwibWFjIjoiMjQxYTlhN2U3YzY2OTA5MmRkOTQ4NTQ0NTAzZmIxZDk4Y2MwYmQ0OWQ0ODNmNzUwMWQyODE0ODFmNDFmOTA0ZiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 33,
+            "harga_pangan": 17000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.724Z",
+            "komoditas": {
+                "nama_komoditas": "Pisang Lokal,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/1CiUbeGfTMr5F6NdLemc3H5VTk1mVapadYeX8Nql.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ims2SGEzM1VTWFFEemNtcmlTaGlwQ3c9PSIsInZhbHVlIjoiQWtYejlCNzBNZThUc0hYb1dsU1lidz09IiwibWFjIjoiZjYyZWQxOGViYTZiZGEyNWRiYmU4ZjgyOTNjZjhiY2UzMmExMWExYTUzMDFmMDM1ZjU5YWJlMWI1MTA5OTNlOCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 13,
+            "harga_pangan": 11000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.620Z",
+            "komoditas": {
+                "nama_komoditas": "Tahu Putih,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/zUVXMeEkDDIY91PSGblQbwFp6hiaZI0urq6ZrzsK.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InVBK3BGSjBjT2FMUGNlb3E2WWlGa1E9PSIsInZhbHVlIjoiaERWSjBvb2FRaEE3K2pUSUl2Y0V2UT09IiwibWFjIjoiMTNkMjNmZTQ2OWIyZmJmNWY2NjE1MTg5MmFmNDJjMGY5NjAyN2RmZDBjMzU3NzQyNmJkYWFmY2RmOGQyYjJiMiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 55,
+            "harga_pangan": 14500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.522Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap IR 64 (Medium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/HaPLrWOofW1j3DOyWSB5TAunH815W45FtEf1Rrfk.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ik9Sdm9RSERIcGdyTDBuU2pSY250bVE9PSIsInZhbHVlIjoiblI2bHd5c3RjWktOWTlHSFZXVnptUT09IiwibWFjIjoiZmM1MmNhOTk1MDU4N2YxNmU1ZTM2NTNlNWJhYzM5MjM0ZTcyODQ0M2YzNzI4ZjIzN2E1OTBkNTIxZmMwNDY2MyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 19,
+            "harga_pangan": 29000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.422Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Merah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/dS9kBuGPwnCh6z2ZA7lydMq4t1JMLvAiajN1jE7F.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImsvdmpLUFJoZGYvRDdQQURFVlpaZkE9PSIsInZhbHVlIjoiN3ppZWxsdTNOUU53MEVDM0hYSEFNQT09IiwibWFjIjoiY2M4ZjU0YjU0MzYyMTcxMGY1YzgzNDQ1MTRlZmJkMGRiZGNmY2ZiMTA5MjM0Y2I0NzU3MDllMGY0ZmRiZDJkZSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 20,
+            "harga_pangan": 40000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.228Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Bombai,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Lz5d8TTqe5YjzhTs6Jul8iea1I6ZKatZx0DNS7Xw.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InowdDBueGpyL2F0eFRTR0F5UVMxVXc9PSIsInZhbHVlIjoiV2pteE5OR3JLOUtleHpSS3hiRU00QT09IiwibWFjIjoiYmRlZGQ1YzlmYTQyMGY3ZTM0NzI0M2JjMjM2NzMxZmJjNzUwMzI0NjU3NTNhZDJiODAyZWUxY2ZhMWFjMGMxYyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 29,
+            "harga_pangan": 3000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.213Z",
+            "komoditas": {
+                "nama_komoditas": "Mie Instan, 1 bks",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/BXBgySoDu1FteEavnuuguJiUgwsDNFk8n0scl1Lh.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImF6QkxsM3RJbUg0QTZrd2xmc203RWc9PSIsInZhbHVlIjoicVQ4OXUvMW93UXptMEYzcTJBbExMQT09IiwibWFjIjoiM2RkZjk4NTJkN2FlM2UxM2U4ZGM2NmIyYzM2Njk1Yjk0NzU1ZmJkOTNjNTA0ZTQxNzljNjU1NDhmYzFiZTQ0NyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 14,
+            "harga_pangan": 15000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:40.111Z",
+            "komoditas": {
+                "nama_komoditas": "Tempe Bungkus,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/HM04pJxpW8qBGDjZw42m3TH3LfOLmC5sah6Xe6rN.jpg",
+                "satuan": {
+                    "id_satuan": 3,
+                    "nama_satuan": "Bungkus"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjZxRmpBWUJ6QzJwV1VSdmtqdlVLcFE9PSIsInZhbHVlIjoiZnlTb3kxOWxoVmlFeG9FSGM2cjZ2UT09IiwibWFjIjoiZjM5ZmQxNjg3ZTJkZWU2MDE0YWFjZDYyMDgxNzRhNzM0MjUxZDY2ZTdkMWJlNjE4MmNiZTAyNTQwNzI1YzgxNiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 9,
+            "harga_pangan": 12500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.921Z",
+            "komoditas": {
+                "nama_komoditas": "Susu Kental Manis, 370 gr",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/dOwkcrZBhv6i4YttliThWse9ZmilkeqS9S8Rpd5F.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkNvN1k0eDZPZXdnL3JDUEcxRWZLOXc9PSIsInZhbHVlIjoidyt0VnRPbU9YdzY1cFk4cnNCdVNiQT09IiwibWFjIjoiMTFjZDBiZDIxNGQyNGE5MzIyYTY0NjM2ZjcxZTFkZWQ1NmRiODgxYjk1N2QzOTNiZTVlMjUzZjFmNDE4MjQ1OSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 3,
+            "harga_pangan": 110000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.827Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Sandung Lamur,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/5gOXp49eMjRFB8rZIGE91ozL2BmVttMeZx9xKl28.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImhqWWgyeWNYUnJxang4aHZDZjgveEE9PSIsInZhbHVlIjoiSTY4UGtFa2VXL2xPLzBXbnBaeUxJdz09IiwibWFjIjoiNjliZmJmYmUxZTE2YjI0YmY3YWRiN2FhOGZiNjVjYzExYWMyMzc5OGNkNjFlODRkZDFiZmZhNzRlMjU4MDkxMCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 5,
+            "harga_pangan": 38000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.716Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Ayam Ras Karkas,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/ruUIVCpEBfS1jTyxdKSrrgRHJF6kg9riKnhfwbxZ.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IktOS3pUQ1JhME9YT25WRW1LeDdtSnc9PSIsInZhbHVlIjoiTzVZWHQrd2w3aFF2eUdlZnYvV21LQT09IiwibWFjIjoiODZlOTBlMjkyNjQ2ZjFiYjYwMWU4MmVmM2RmNmYzYmI3MjJmNzMyYjliYzliOTI3MWJiZTZiNDdlNjRmOTUwZCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 44,
+            "harga_pangan": 17500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.612Z",
+            "komoditas": {
+                "nama_komoditas": "Gula Pasir Kemasan, 1kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/jSWKUI2D3Jst1qrsxo31KmkDJWDLzxxrhogB6789.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Iks0WjZtRlJNZGdlRGx4ZENXSlowN1E9PSIsInZhbHVlIjoiQXQwSmFlTGtGWUlDSjdXRUxGNmRpQT09IiwibWFjIjoiMGFiYTRiYWJiNjljMTI0ZWFhNjQ3YWQ0ZTFjZjhiNmM5MGY4YjFmMDJmZDVlZjY3ZGYxMWM3NmYzYWY5ZjkxNCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 15,
+            "harga_pangan": 60000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.421Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Merah Keriting,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/yU2j9OH3rFPgfnosH10fUAiX9FTrdP4KRaYjV0dL.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjdkTjdPbjJoZk1Scjd6V0FORHZVK1E9PSIsInZhbHVlIjoieFFMdjBua2tzazZvNGZLYTRZTzRadz09IiwibWFjIjoiYTFlNzQ4YzU2ZjEyYzljMWUxNzRkYzJlOGE4MTJlZTdjMjhkMWVmM2M4NDA2MjE4OTM3ZWQwYTU1NGIwNzRiZSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 16,
+            "harga_pangan": 60000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.317Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Merah Besar,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/qhwaFYpsNj2gtlCZXN7eOnxNtuhZ0D2y1iOmkIcY.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImVvNDh6ak5QNmJoNmtBRUdINjRQdEE9PSIsInZhbHVlIjoiWE9HOXdDRVhYUFlDNzhrMGhTTGVXdz09IiwibWFjIjoiMDAxNzkzYThlYjljNzhhYzViYzA2MmQ3MTNiZjU3MDhiNDBkMjNmNzdhZTdiYjY0OGM4MmY1MjM5OWU0MzBmNSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 17,
+            "harga_pangan": 68000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.214Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Rawit Merah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/UNBUbn9MMvxQ1qJ99VoaAK1aay85F11MRSrPZRmN.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjU5SlZZc3FOS0FpaGU2UFl4UnkwUEE9PSIsInZhbHVlIjoicnBBQ0tJd2ZSN21yOEw3ejRlWlcwQT09IiwibWFjIjoiMjgzMWY2ZjhjZjJiNjZjZmU0ZDA3MTllMmYzZDIzNTk4MmM4MWU4Nzc2MDJkYWRmZjEzYTE2YWI3MTA3OTQ4ZSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 12,
+            "harga_pangan": 11000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.119Z",
+            "komoditas": {
+                "nama_komoditas": "Kedelai Impor,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/0VQvju5LnuNB2zYwHvMWb4ywam0GEVsVvwxc2mI2.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Im5VYUI1SUd4cWh6Q3hGenJWQm9HUUE9PSIsInZhbHVlIjoiSkZGVklmZjBsWGdNa2VKR0FuQ1hNQT09IiwibWFjIjoiMGJiY2U2OTJiMWZjZmI5NGJjZDA5NGJiMTQ1YjMyYzgyN2ZmNjMzNjFiMzYxN2JhOGM4NDAzMGEyNDNjZGViNCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 34,
+            "harga_pangan": 25000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:39.020Z",
+            "komoditas": {
+                "nama_komoditas": "Jeruk Lokal,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/XvB6umt0hcX0bo99kXC0DccIHwCQJPGXWiIUY82l.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InltUEgvWDczM0l2cnFVWlVFckZGZ1E9PSIsInZhbHVlIjoiRHkvSXZDWkRsa0ZFek9ZMk0vWlhOZz09IiwibWFjIjoiZDE5OTk5ZjA4MzI3NWUzOWNiMmFhNWQ5OTFmZTVlNzZiMzdkYzUzMzJkOTNmNjU3ZjYxZjcxMDgwMDc2ZjBhNyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 40,
+            "harga_pangan": 10000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:38.819Z",
+            "komoditas": {
+                "nama_komoditas": "Ketimun Sedang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/uFU6uP57y40Vj4Ojcq2A0z5yI4QvIBudnIhTnV8Q.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkhORTc3KzZuamdOSGV5WkcyM3VBdHc9PSIsInZhbHVlIjoiUWZWVFRuTm9JYm5QN1JwNng5bmkvUT09IiwibWFjIjoiMmNhNTc0MzQxMjIwNDY3MDdhNmU4Yjk2ZDkyZmUzNjcyNjIxOTEwNjBmZDBkNmQ2NGQ5YTBhOWM4ZWFlOGMyYyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 54,
+            "harga_pangan": 14000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:38.726Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap C4 (Medium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/rYAhauito2eaa30wGKSwYn3GFyPExUkkhL44Nh0f.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImZoMFNUdExDT1R1cUFVdWRqbUhNSlE9PSIsInZhbHVlIjoidGVpVVhtUmpoZ0QzNCt0ZEJ5b0pqQT09IiwibWFjIjoiMTI3NDQ1YWQwYWEwMTQ0MGUxOWRiMDMxYjI2NzBiNjZlNmZjYzk2MDc1YzIxNGE1MWQ1Yzk1NWNkNWVhMjRkMyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 8,
+            "harga_pangan": 60000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:38.634Z",
+            "komoditas": {
+                "nama_komoditas": "Telur Ayam Kampung,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/zdGgmgC6okdRx2UPKcZGu4TalXSytFf4mJuuvgxx.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjdOQ1g4S2crVG8rbXYyQmVXcHZUeEE9PSIsInZhbHVlIjoiZFp6bkJXYndqSDVVcFpVaE4xa2gzdz09IiwibWFjIjoiMDE4NWFiNWZjZjNmZGJkZGI0N2EwNDJjMTA1M2U1OTEwMTNhN2JlZGM3ZjhhODFlZjA2MzlhZGNmZjAyNTY5OSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 11,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:38.514Z",
+            "komoditas": {
+                "nama_komoditas": "Tepung Terigu,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/IV2Ceyg0I1x3UHopGWLDM2qWlEX0aSALmZvt5pSr.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlpNWkNJdityRUlaZDhMdzMxWHJ6Z3c9PSIsInZhbHVlIjoiKzhkU0RkdzFnOEhCa0tqeEYzZDkyQT09IiwibWFjIjoiNDliYTU5ZjI0YTRkODdlNWQ0MzdiODQyZGFkMTYwNTJlYzkwNGFmZTRiODI0NDA2M2ZjZjNhN2ZlM2I0MWNjNyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 21,
+            "harga_pangan": 36000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:38.315Z",
+            "komoditas": {
+                "nama_komoditas": "Bawang Putih Honan,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/qw8y1BA0ihpGWDBGf2aykHGqfy012q7dRLbyQuTt.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjZUOWtqa3RndGNTOHRyRFBVaUxoY2c9PSIsInZhbHVlIjoiRU9GaTJxTnlZUkFTbEg2aHVmYXBYQT09IiwibWFjIjoiNGI3OTdmM2NjNjVkNDgwODYzNTlhODIyYWViOTk0YjBlYjBmMzQzMzJkOTdkNzEwNWU0ZmZiYzU1NGE2OGI5MSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 24,
+            "harga_pangan": 35000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:38.013Z",
+            "komoditas": {
+                "nama_komoditas": "Ikan Tongkol,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/mvgX58NBuv46vfB6sqZSJfdByU6jd4q3HXirqTWX.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkVIWEs1aWUyVk5nTjhxR1RtVmhTcGc9PSIsInZhbHVlIjoialdvcnNrcjE1R0ZOV1EwZC9VQzIyQT09IiwibWFjIjoiNzY4NjkxZTc0MjhmZThmOTZmOTI0NzRlMTA0NWU5YThhMTExOGY0MWIyODYxOGU5MDQ5NjBiZTc2NTM0MDcxZSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 27,
+            "harga_pangan": 75000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.914Z",
+            "komoditas": {
+                "nama_komoditas": "Udang Basah,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/xRKU3kErHn7nKIqXIt0q1V9cHgnv2qMSLnBc7nE6.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjF5ZVM4MW5iaFhzSnZmL3R1QVBPRFE9PSIsInZhbHVlIjoiTEpiWWNyY3N4NnhsWDFsMStRMlQrZz09IiwibWFjIjoiYjhiNGM0M2Q5ODRkZGU3MmY1ZWUwMzk4YWYwODk1OGJlOGMwM2ExNzMyMmNkNmEyN2ZiMmJkZTJjZWM5ODU4NyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 32,
+            "harga_pangan": 6000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.726Z",
+            "komoditas": {
+                "nama_komoditas": "Ketela Pohon,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/MxQr8E7KeoWA1U7DUA4kw6jYdlCX4MNCXaeWzaKc.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6India2VrYkNGai8xOHRZTzRrcW9PWWc9PSIsInZhbHVlIjoiZCswa0p2N2IzR3lxc1BGVUNscTY2QT09IiwibWFjIjoiZjU2Y2E4ZWZhZTFhZjJmNzQzYjRmYjVjNGZjMmM2Y2U3MzY0ZDFmODQ1OTkyZTAwMWJkNDE1N2ViOGE2ZmNjZiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 36,
+            "harga_pangan": 16000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.713Z",
+            "komoditas": {
+                "nama_komoditas": "Tomat,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Hf6pMcdFdFn7k8Mf9HqAE4t2SbprfKrVdapsjYmk.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkgxVWFmaHZuVVlxaWQxMisza1lxbGc9PSIsInZhbHVlIjoiQUltZFNjMmwzeDM2R0Q3b0c5UTdadz09IiwibWFjIjoiZmEyZDRmNDAzYmUyYmRkYTkwN2U1ODIzYTE5MTA1MjM3ZmYyMjlmNzMxY2YxYmY1NTU0OGJkM2FhY2M5OGJkYyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 37,
+            "harga_pangan": 17000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.618Z",
+            "komoditas": {
+                "nama_komoditas": "Kentang Sedang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/U5Gjv052z0TzaKn0zmcqN77EYoAC5qkRhUjc5duz.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Imx6VHJiYWpWU3NLalZyRUJsU09Ga1E9PSIsInZhbHVlIjoiUGxEY2RlVTZGKzgzVWlSWHFoQ1l0dz09IiwibWFjIjoiZTMxYzIyOTc2ZTc1MGQyMTgzZjY4YWIxODMwOTQyNzk0OWM5NmJjY2MxYzMyYTY5Yzk0NTY0MGU0N2I4YjVjMSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 38,
+            "harga_pangan": 7000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.519Z",
+            "komoditas": {
+                "nama_komoditas": "Kangkung,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/VJIKq1fPEgtPxLPYrWZTSENvRqVDZJCKgerGeHL9.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjN1RDJ0WURORDQ3dmF1ZjNNeGIzQlE9PSIsInZhbHVlIjoid3BFdkZpS3hyNDhKbTlvM0UyQjVjdz09IiwibWFjIjoiYmMxNzE0MjI4OTRkOWI0MzlmOGJmMGRmNmU2YmY2YjRmNGQ3NTZlN2ZmNTRiNDEyNjgyMjE1YTAwN2RlZDViOSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 35,
+            "harga_pangan": 6000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.432Z",
+            "komoditas": {
+                "nama_komoditas": "Sawi Hijau,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/6tLDRo85owKlPhuRHGG51URN3Q2Q0u99LWyTgSJ4.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6Ik81dE85ejgxa25BdWlGbE8rcURmMmc9PSIsInZhbHVlIjoiMXZhaVFvVjB4WGZqbjNzUlZWQWs0Zz09IiwibWFjIjoiZDU2OTNjOGI3YzUyMTE0OTQ5YTdkNzZkZTA2MDhkZDYxOTM4OGI3Y2Y1OGFhMTNlMWU1YjlhN2I2MGYyNzk2ZiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 43,
+            "harga_pangan": 17500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.322Z",
+            "komoditas": {
+                "nama_komoditas": "Gula Pasir Curah, 1kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Dgz9ZYOFD4xB5aLqRpE4pjAVmyUgTt7sXWi96out.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkxMWWFtWjhEV0xDY3VFY3huNm93TWc9PSIsInZhbHVlIjoiZUJrdVpWZ3BOTThvZnI4Tk9LSW84QT09IiwibWFjIjoiYzg2NDVjNDYyOGM0ZmI4OGI0NzZjZGNkZDhiY2M2ODYzYjY0MDlkNGJlN2VkMDYxNGVkY2EzMTdjOGI3OGZhNSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 39,
+            "harga_pangan": 13000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.221Z",
+            "komoditas": {
+                "nama_komoditas": "Kacang Panjang,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/Jcs7OKDqb3SbbYCgikCr6PJMXdQrBKgOyrJcw7Zs.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IlVZRVFURjYyeEJXK0JYNm9YaGVWdFE9PSIsInZhbHVlIjoiNlZRd2lGKzUwVndlWm5TcGJoQnFKdz09IiwibWFjIjoiMDAwZjk3NzUyN2Q4MzQ1Y2JkYzViYjg5MjU4OTQ4NjBiN2Y1NjRkMGU2YjZiZWExNzQ4OTcyMjBjM2U0ZjA2ZCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 48,
+            "harga_pangan": 12500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:37.116Z",
+            "komoditas": {
+                "nama_komoditas": "Beras SPHP Bulog, 1 Kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/zls9amBudtXC1nLRAsZjX0kHgpL5RtioApsCAWW0.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImMrbytUVmhKMU0yVFh6MnJ3aTRtd2c9PSIsInZhbHVlIjoiNmN0S0hNcG1KdmFDSU9VRVZqdGRNUT09IiwibWFjIjoiMDRhYzk4ZDU1ZDc1MzZiNjVjNzc3NGIzMTM1Yzg2NmU2ZTZjZjkxYzJhN2YxNTI0YjRiMzhkNmQ1NmNmYzhjMiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 56,
+            "harga_pangan": 12000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:36.916Z",
+            "komoditas": {
+                "nama_komoditas": "Kedelai Lokal,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/2mLcYTMt3ABXzxsiW03gUa7Ch7v4o2j4wpLfaHKg.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6InMxSnhSTEJHRkVqOXRoZW1SVHBCVmc9PSIsInZhbHVlIjoiaTQyVGpETEg2QXhDZVVIZjlQVnQ1Zz09IiwibWFjIjoiOTg4OTBlZDQ4ZWQ5NWQ0ZGEzN2NiZDQyZWUzMmU3NzhiNjdkOThhYzA5MDEzYzhkZjdjY2QxYzY3NDU1NmE1NyIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 45,
+            "harga_pangan": 18500,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:36.711Z",
+            "komoditas": {
+                "nama_komoditas": "Minyak Goreng Curah,1 lt",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/H3W5PPQUusX2K0L4ZywbhOWlWFVHJwKqQCvY9hwu.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6ImJ6cUorVmxmQVF0SG0yUzNqUzB6T3c9PSIsInZhbHVlIjoidzNIVDBhQTU2cVBZdkpXOUlDaTY3dz09IiwibWFjIjoiMTRlYWI1YTU4ZWRhYmE4NTNkNzIzOWUzMzA2ZDgyNzYxNGE2OTQ2OWYxYzFjYzU5NTE1Mjc0NzRkNWNkMDFmNSIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 18,
+            "harga_pangan": 55000,
+            "tgl_harga_pangan": "2026-10-29",
+            "created_at": "2026-10-28T17:05:05.229Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-10-29T07:07:36.215Z",
+            "komoditas": {
+                "nama_komoditas": "Cabai Rawit Hijau,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/ps1XrMV26QDDJxXoUWHmvSrM8JIttEEyRiApR6bY.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjkrVm5keGtsbFY1WUxDcnRBR3dXMWc9PSIsInZhbHVlIjoiaWZ2MTFiaUswOVo4OUNtbmg3MnBSQT09IiwibWFjIjoiMTFiNWE3ODQyZTQwMGI4NWU0M2IzMTlhMjhjNjI4ZjZlOGQ0YjA0MjQ3NDI0MjQ4ZmUyYTdiOWMwOGMzMGVkOCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 4,
+            "harga_pangan": 75000,
+            "tgl_harga_pangan": "2026-02-02",
+            "created_at": "2026-02-01T17:05:12.931Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-02-04T04:30:21.793Z",
+            "komoditas": {
+                "nama_komoditas": "Daging Sapi Tetelan,1 kg",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/xiaLZxChScuNSTe9RMaiX9lcjAQpvTDfHnlXjuyU.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IkxjR1dJRVJvbzhBQ2ZJVHlVVlNEZ1E9PSIsInZhbHVlIjoib3NoMEJKdHV4cmdVc20vVVN2VlQzQT09IiwibWFjIjoiZmQzMjdhMDE0OTYxNzllMDZhNzMxOTM5OTg4YTMzMTY1MDgxNDc1ODAzNjAzOGQ3MzJkYmNhZDMwMzI5ZjdmZCIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 51,
+            "harga_pangan": 20000,
+            "tgl_harga_pangan": "2026-02-02",
+            "created_at": "2026-02-01T17:05:12.931Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-02-04T04:30:18.679Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap Angsa (Khusus)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/013yAxBd9D8qkiLkVbuRactZLXQfX22BwBlTdBXq.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjV1R1M5eEZCcXo3blF4VHYrMjhZZEE9PSIsInZhbHVlIjoiWVlwTWpycTIwSk9rdHh0empNeUhvQT09IiwibWFjIjoiYTJiOTA5NjNiMjIwZTYyN2Y3ZDM5YjZiMmYxOTA5NDE2MjE0NmZmM2YwNmE4NjBhMTU3ZDNkNzViOWUxZDMwZiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 53,
+            "harga_pangan": 15600,
+            "tgl_harga_pangan": "2026-02-02",
+            "created_at": "2026-02-01T17:05:12.931Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-02-04T04:30:18.481Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap mentik wangi (Premium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/6xkeLVGVKW0LRlwESHUoPewl1hl4IZtGmlUFfzXj.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        },
+        {
+            "id_harga_pangan": "eyJpdiI6IjlmdytzK0IyOUx4MzVuSXJybWp6ZXc9PSIsInZhbHVlIjoiZ3ZsbERIbXIzdWdTUXZvZitjQzVFUT09IiwibWFjIjoiZWRhYTdiMWViMzQ3MzAyYzFiMGZhZDQ3ZjEyZjI4ZjQ2NTIxZTRkY2U1NzIzMTQyM2RmNzRhN2JiNGExNTA3MiIsInRhZyI6IiJ9",
+            "id_pasar": 8,
+            "id_komoditas": 52,
+            "harga_pangan": 14600,
+            "tgl_harga_pangan": "2026-02-02",
+            "created_at": "2026-02-01T17:05:12.931Z",
+            "created_by_id": "cron",
+            "created_by_name": "cron",
+            "id_jss_petugas_verifikator": "JSS-Q8782",
+            "nama_petugas_verifikator": "OLIVIA NRI LAKSITA WIJAYA",
+            "updated_at": "2026-02-04T04:30:17.690Z",
+            "komoditas": {
+                "nama_komoditas": "Beras Cap DM Delanggu (Premium)",
+                "ilustrasi_komoditas": "https:\/\/hargapangan.jogjakota.go.id\/storage\/ilustrasi_komoditas\/O9piWYp45mgZdlLslrWZUuwt4yAcn1Xl5NASfzhh.jpg",
+                "satuan": {
+                    "id_satuan": 2,
+                    "nama_satuan": "Kg"
+                }
+            },
+            "status_harga_pangan": {
+                "nama_status": "Terverifikasi"
+            },
+            "pasar": {
+                "nama_pasar": "Pasar Prawirotaman",
+                "alamat_pasar": "Jl. Parangtritis No.103, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153"
+            },
+            "param_trend": "tetap",
+            "perubahan_rp": 0,
+            "perubahan_persen": 0
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+bahan,berat_beli_kg,harga_per_kg,perkiraan_biaya,sumber_harga
+Singkong,1588.2,5000,7941176,pasar
+Pepaya,800.0,8500,6800000,pasar
+Salak pondoh,762.7,10000,7627119,pasar
+Wortel,337.5,14000,4725000,pasar
+Tempe kedelai murni,300.0,14000,4200000,pasar
+Tahu,300.0,10500,3150000,pasar
+Beras giling,300.0,14000,4200000,pasar
+Pisang ambon,300.0,16000,4800000,pasar
+Sawi hijau (caisim),258.6,7000,1810345,pasar
+Kacang panjang,228.3,8000,1826087,pasar
+Daun singkong,206.9,6000,1241379,sintetis
+Ikan kembung,187.5,45000,8437500,pasar
+Ikan bandeng,187.5,43350,8128125,pasar
+Telur ayam ras,185.4,24000,4449438,pasar
+Ikan tongkol,150.0,40000,6000000,pasar
+Minyak goreng sawit,138.0,15700,2166600,pasar
+Santan (dengan air),120.0,25000,3000000,sintetis
+Labu siam,108.4,6000,650602,sintetis
+Kubis/kol,100.0,10000,1000000,pasar
+Kacang hijau,75.0,29000,2175000,pasar
+Kentang,70.6,16500,1164706,pasar
+Jagung kuning pipil,60.0,8500,510000,pasar
+Gula kelapa (gula jawa),48.0,24500,1176000,pasar
+Ikan teri kering,45.0,55000,2475000,pasar
+Kacang tanah,45.0,42000,1890000,pasar
+Kecap manis,39.0,35000,1365000,sintetis
+Tomat merah,30.0,11000,330000,pasar
+Tepung terigu,30.0,12500,375000,pasar

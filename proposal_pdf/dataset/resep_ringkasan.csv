@@ -1,0 +1,64 @@
+id,nama,komponen,biaya,energi,protein,lemak,kh,serat,besi,kalsium,bahan_harga_sintetis
+P01,Nasi putih,pokok,840,214.2,5.0,1.0,46.3,0.8,1.1,88.2,
+P02,Nasi putih porsi besar,pokok,1050,267.8,6.3,1.3,57.8,1.0,1.4,110.2,
+P03,Nasi jagung,pokok,730,216.0,5.3,2.1,44.7,2.0,1.2,64.8,
+P04,Nasi kuning,pokok,1515,232.5,5.3,2.5,47.4,1.0,1.1,92.0,santan
+P05,Kentang rebus,pokok,3882,124.0,4.2,0.4,27.0,3.6,1.4,126.0,
+H01,Ayam goreng lengkuas,hewani,3799,210.9,9.1,19.5,0.0,0.0,0.8,7.0,
+H02,Ayam kecap,hewani,4058,201.3,9.7,17.7,1.2,0.2,1.3,17.6,kecap
+H03,Opor ayam,hewani,4440,185.6,9.7,15.5,2.3,0.4,0.8,14.5,santan
+H04,Ayam bumbu kuning,hewani,3690,149.0,9.1,12.5,0.0,0.0,0.8,7.0,
+H05,Telur dadar,hewani,1893,146.6,6.8,12.9,0.4,0.0,1.6,47.3,
+H06,Telur ceplok kecap,hewani,2173,152.3,7.3,13.0,1.1,0.1,2.1,57.1,kecap
+H07,Telur bumbu bali,hewani,2281,144.3,7.0,11.0,3.9,0.2,1.7,48.6,
+H08,Pindang telur,hewani,2158,88.2,7.1,6.0,0.8,0.0,1.9,53.4,kecap
+H09,Orak-arik telur wortel,hewani,2212,136.1,7.0,11.1,2.0,0.6,1.8,56.3,
+H10,Pindang bandeng,hewani,3210,61.5,10.0,2.4,0.0,0.0,1.0,10.0,
+H11,Tongkol suwir kecap,hewani,2654,97.8,7.1,5.8,4.5,0.0,1.1,52.1,kecap
+H12,Ikan kembung goreng,hewani,3222,124.4,10.7,8.7,1.1,0.0,0.4,68.0,
+H13,Udang goreng tepung,hewani,5535,131.6,9.3,7.2,7.8,0.3,3.3,56.6,
+N01,Tempe bacem,nabati,1401,164.0,10.6,9.9,10.6,1.8,2.1,81.3,
+N02,Tempe goreng tepung,nabati,1235,195.7,11.3,11.5,14.5,2.0,2.1,79.7,
+N03,Orek tempe,nabati,1427,159.8,10.8,9.8,9.5,1.8,2.4,85.9,kecap
+N04,Perkedel tempe,nabati,1240,157.7,9.6,11.6,5.5,1.4,1.9,70.6,
+N05,Tumis tempe kacang panjang,nabati,1212,130.8,8.8,8.5,6.5,1.9,1.7,74.0,
+N06,Tahu bacem,nabati,1226,103.5,5.6,7.8,4.2,0.2,1.8,115.3,
+N07,Tahu goreng,nabati,935,101.9,5.5,9.3,0.4,0.2,1.7,111.5,
+N08,Pepes tahu,nabati,1350,56.6,6.8,3.5,0.7,0.3,2.0,120.5,
+N09,Perkedel tahu,nabati,1327,116.9,6.2,10.3,1.2,0.5,1.9,113.4,
+N10,Tahu kecap,nabati,1394,92.3,6.0,7.5,1.6,0.5,2.2,122.1,kecap
+S01,Sayur sop,sayur,1514,35.4,1.4,0.5,6.9,2.0,1.3,49.2,
+S02,Sayur bening bayam,sayur,1325,12.8,0.7,0.3,2.4,1.6,2.3,108.7,bayam
+S03,Sayur asem,sayur,974,29.2,0.9,0.4,5.8,2.6,0.4,19.3,labu_siam
+S04,Kangkung tumis,sayur,1254,65.2,2.5,5.5,2.9,1.6,1.7,50.2,
+S05,Tumis kacang panjang wortel,sayur,1251,68.7,1.4,5.2,4.6,2.0,0.6,41.2,
+S06,Capcay sederhana,sayur,1363,71.2,1.4,5.5,4.6,2.0,1.8,89.0,
+S07,Tumis buncis wortel,sayur,1844,70.2,1.4,5.3,5.6,2.0,0.6,61.8,
+S08,Sayur lodeh labu siam,sayur,1363,42.6,1.1,2.1,5.3,3.3,0.3,22.6,"labu_siam,santan"
+S09,Oseng sawi,sayur,982,65.2,1.7,5.2,3.0,1.9,2.2,165.0,
+S10,Lalapan ketimun tomat,sayur,1666,10.0,0.4,0.2,1.9,0.6,0.6,16.5,
+F01,Pisang,buah,1600,81.0,0.8,0.6,18.2,1.9,0.1,15.0,
+F02,Pepaya,buah,1133,46.0,0.5,0.1,12.2,1.7,1.7,23.0,
+F03,Jeruk,buah,2361,45.0,0.9,0.2,11.2,2.4,0.4,33.0,
+F04,Melon,buah,2582,37.0,0.6,0.4,7.8,1.0,0.4,12.0,
+F05,Semangka,buah,1739,28.0,0.5,0.2,6.9,0.4,0.2,7.0,semangka
+F06,Salak,buah,1271,65.2,0.6,0.3,15.1,1.5,2.9,28.5,
+F07,Apel,buah,2784,57.0,0.5,0.4,12.8,2.4,0.6,9.0,
+P06,Singkong rebus,pokok,882,231.0,1.5,0.5,55.2,2.7,1.6,115.5,
+P07,Ubi jalar kukus,pokok,1412,178.5,0.8,0.6,37.6,6.3,0.6,45.0,ubi_jalar
+H14,Sop ayam,hewani,3890,146.5,8.3,10.3,5.5,1.4,1.5,42.2,
+H15,Semur telur,hewani,2652,102.8,7.7,6.1,3.8,0.4,2.2,69.7,kecap
+H16,Teri goreng kacang,hewani,1865,166.1,9.2,13.9,2.6,1.3,1.4,227.4,
+H17,Tongkol bumbu kuning,hewani,2500,50.0,6.8,0.8,4.0,0.0,0.8,46.0,
+H18,Pepes ikan kembung,hewani,3368,63.7,10.7,1.7,1.3,0.1,0.4,68.4,
+N11,Tahu isi sayur,nabati,1316,139.9,6.2,9.4,9.7,1.1,2.1,117.0,
+N12,Semur tahu,nabati,1593,58.1,6.3,2.5,3.8,0.7,2.3,133.9,kecap
+N13,Kering tempe kacang,nabati,1612,214.1,11.3,15.3,10.9,2.2,2.3,97.4,
+N14,Tempe bumbu kuning,nabati,1100,100.5,10.4,4.4,6.8,1.8,2.0,77.5,
+N15,Bubur kacang hijau,nabati,1721,136.0,6.4,3.2,21.8,2.2,2.1,66.8,santan
+S11,Sayur daun singkong santan,sayur,1314,54.4,4.1,2.7,5.8,2.7,0.8,104.6,"daun_singkong,santan"
+S12,Sayur bayam jagung,sayur,1560,44.8,1.7,0.4,9.3,1.8,2.0,84.5,"bayam,jagung_muda"
+S13,Pecel sayur,sayur,2040,112.3,5.6,7.0,8.5,3.2,2.6,126.2,bayam
+S14,Sup sawi wortel,sayur,1140,23.0,1.4,0.3,4.0,1.9,1.7,121.2,
+S15,Tumis labu siam wortel,sayur,1178,68.2,0.6,5.2,5.3,3.8,0.5,18.2,labu_siam
+F08,Nanas,buah,1887,40.0,0.6,0.3,9.9,1.4,0.9,22.0,nanas

@@ -1,0 +1,200 @@
+PROMPT ILUSTRASI MENU MBG
+=========================
+
+Cara pakai:
+1. Buka pembuat gambar AI (Canva AI, ChatGPT, Gemini, Bing Image Creator, atau Leonardo).
+2. Atur ukuran PERSEGI (1:1).
+3. Supaya gayanya sama dengan 4 ilustrasi yang sudah ada, unggah N01.jpg (tempe bacem) sebagai gambar acuan,
+   lalu tambahkan kalimat ini di awal prompt: "Match the illustration style of the attached image."
+4. Copy satu prompt di bawah, buat gambarnya, lalu simpan dengan nama file yang tertulis (misalnya H05.jpg) di folder ini.
+5. Periksa hasilnya: satu gambar = satu hidangan saja, tanpa teks, tanpa lauk lain di sampingnya.
+   Kalau hasilnya berisi banyak lauk, tambahkan: "only this single dish, nothing else" lalu buat ulang.
+
+Yang sudah ada: N01, P01, P02, P03. Sisa: 59 resep.
+
+--- MAKANAN POKOK ---
+
+[P04.jpg]  Nasi kuning
+flat vector food illustration, top-down view, one portion of Indonesian nasi kuning (a single mound of yellow turmeric coconut rice only, no side dishes) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[P05.jpg]  Kentang rebus
+flat vector food illustration, top-down view, one portion of Indonesian boiled potato chunks on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[P06.jpg]  Singkong rebus
+flat vector food illustration, top-down view, one portion of Indonesian boiled cassava (singkong) pieces on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[P07.jpg]  Ubi jalar kukus
+flat vector food illustration, top-down view, one portion of Indonesian steamed orange-yellow sweet potato pieces on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+--- LAUK HEWANI ---
+
+[H01.jpg]  Ayam goreng lengkuas
+flat vector food illustration, top-down view, one portion of Indonesian ayam goreng lengkuas (fried chicken piece topped with crispy golden galangal flakes) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H02.jpg]  Ayam kecap
+flat vector food illustration, top-down view, one portion of Indonesian ayam kecap (chicken pieces in glossy sweet soy sauce with tomato slices) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H03.jpg]  Opor ayam
+flat vector food illustration, top-down view, one portion of Indonesian opor ayam (chicken in creamy pale yellow coconut milk curry) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H04.jpg]  Ayam bumbu kuning
+flat vector food illustration, top-down view, one portion of Indonesian ayam bumbu kuning (chicken braised in yellow turmeric spices) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H05.jpg]  Telur dadar
+flat vector food illustration, top-down view, one portion of Indonesian telur dadar (folded omelette) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H06.jpg]  Telur ceplok kecap
+flat vector food illustration, top-down view, one portion of Indonesian telur ceplok kecap (fried sunny-side-up egg drizzled with sweet soy sauce) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H07.jpg]  Telur bumbu bali
+flat vector food illustration, top-down view, one portion of Indonesian telur bumbu bali (halved boiled eggs in mild red tomato sauce) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H08.jpg]  Pindang telur
+flat vector food illustration, top-down view, one portion of Indonesian pindang telur (brown-marbled braised boiled eggs) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H09.jpg]  Orak-arik telur wortel
+flat vector food illustration, top-down view, one portion of Indonesian orak-arik telur wortel (scrambled egg with diced carrot) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H10.jpg]  Pindang bandeng
+flat vector food illustration, top-down view, one portion of Indonesian pindang bandeng (milkfish piece in yellow sour broth) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H11.jpg]  Tongkol suwir kecap
+flat vector food illustration, top-down view, one portion of Indonesian tongkol suwir kecap (shredded tuna in sweet soy sauce) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H12.jpg]  Ikan kembung goreng
+flat vector food illustration, top-down view, one portion of Indonesian ikan kembung goreng (whole fried mackerel) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H13.jpg]  Udang goreng tepung
+flat vector food illustration, top-down view, one portion of Indonesian udang goreng tepung (battered fried shrimp) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H14.jpg]  Sop ayam
+flat vector food illustration, top-down view, one portion of Indonesian sop ayam (chicken soup with carrot and potato in a small bowl) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H15.jpg]  Semur telur
+flat vector food illustration, top-down view, one portion of Indonesian semur telur (boiled eggs and potato in dark sweet soy stew) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H16.jpg]  Teri goreng kacang
+flat vector food illustration, top-down view, one portion of Indonesian teri goreng kacang (crispy fried anchovies with peanuts) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H17.jpg]  Tongkol bumbu kuning
+flat vector food illustration, top-down view, one portion of Indonesian tongkol bumbu kuning (tuna pieces in yellow turmeric sauce) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[H18.jpg]  Pepes ikan kembung
+flat vector food illustration, top-down view, one portion of Indonesian pepes ikan kembung (mackerel steamed in an opened banana leaf parcel) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+--- LAUK NABATI ---
+
+[N02.jpg]  Tempe goreng tepung
+flat vector food illustration, top-down view, one portion of Indonesian tempe goreng tepung (battered fried tempeh slices) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N03.jpg]  Orek tempe
+flat vector food illustration, top-down view, one portion of Indonesian orek tempe (stir-fried tempeh matchsticks in sweet soy) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N04.jpg]  Perkedel tempe
+flat vector food illustration, top-down view, one portion of Indonesian perkedel tempe (tempeh fritter patties) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N05.jpg]  Tumis tempe kacang panjang
+flat vector food illustration, top-down view, one portion of Indonesian tumis tempe kacang panjang (stir-fried tempeh cubes with long beans) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N06.jpg]  Tahu bacem
+flat vector food illustration, top-down view, one portion of Indonesian tahu bacem (sweet braised brown tofu blocks) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N07.jpg]  Tahu goreng
+flat vector food illustration, top-down view, one portion of Indonesian tahu goreng (golden fried tofu cubes) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N08.jpg]  Pepes tahu
+flat vector food illustration, top-down view, one portion of Indonesian pepes tahu (tofu steamed in an opened banana leaf parcel) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N09.jpg]  Perkedel tahu
+flat vector food illustration, top-down view, one portion of Indonesian perkedel tahu (tofu fritter patties with carrot bits) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N10.jpg]  Tahu kecap
+flat vector food illustration, top-down view, one portion of Indonesian tahu kecap (tofu cubes in sweet soy sauce with tomato) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N11.jpg]  Tahu isi sayur
+flat vector food illustration, top-down view, one portion of Indonesian tahu isi sayur (stuffed fried tofu with vegetables) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N12.jpg]  Semur tahu
+flat vector food illustration, top-down view, one portion of Indonesian semur tahu (tofu and potato in dark soy stew) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N13.jpg]  Kering tempe kacang
+flat vector food illustration, top-down view, one portion of Indonesian kering tempe kacang (crispy sweet tempeh sticks with peanuts) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N14.jpg]  Tempe bumbu kuning
+flat vector food illustration, top-down view, one portion of Indonesian tempe bumbu kuning (tempeh in yellow turmeric spices) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[N15.jpg]  Bubur kacang hijau
+flat vector food illustration, top-down view, one portion of Indonesian bubur kacang hijau (mung bean porridge with coconut milk in a small bowl) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+--- SAYUR ---
+
+[S01.jpg]  Sayur sop
+flat vector food illustration, top-down view, one portion of Indonesian sayur sop (clear vegetable soup with carrot, potato and cabbage in a small bowl) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S02.jpg]  Sayur bening bayam
+flat vector food illustration, top-down view, one portion of Indonesian sayur bening bayam (clear spinach soup with tomato in a small bowl) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S03.jpg]  Sayur asem
+flat vector food illustration, top-down view, one portion of Indonesian sayur asem (tamarind vegetable soup with chayote and long beans) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S04.jpg]  Kangkung tumis
+flat vector food illustration, top-down view, one portion of Indonesian kangkung tumis (stir-fried water spinach) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S05.jpg]  Tumis kacang panjang wortel
+flat vector food illustration, top-down view, one portion of Indonesian tumis kacang panjang wortel (stir-fried long beans and carrot) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S06.jpg]  Capcay sederhana
+flat vector food illustration, top-down view, one portion of Indonesian capcay (stir-fried cabbage, carrot and mustard greens) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S07.jpg]  Tumis buncis wortel
+flat vector food illustration, top-down view, one portion of Indonesian tumis buncis wortel (stir-fried green beans and carrot) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S08.jpg]  Sayur lodeh labu siam
+flat vector food illustration, top-down view, one portion of Indonesian sayur lodeh labu siam (chayote and long beans in light coconut milk soup) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S09.jpg]  Oseng sawi
+flat vector food illustration, top-down view, one portion of Indonesian oseng sawi (stir-fried mustard greens) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S10.jpg]  Lalapan ketimun tomat
+flat vector food illustration, top-down view, one portion of Indonesian lalapan (fresh cucumber and tomato slices) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S11.jpg]  Sayur daun singkong santan
+flat vector food illustration, top-down view, one portion of Indonesian sayur daun singkong santan (cassava leaves in coconut milk) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S12.jpg]  Sayur bayam jagung
+flat vector food illustration, top-down view, one portion of Indonesian sayur bayam jagung (clear spinach and sweet corn soup) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S13.jpg]  Pecel sayur
+flat vector food illustration, top-down view, one portion of Indonesian pecel sayur (boiled vegetables with peanut sauce) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S14.jpg]  Sup sawi wortel
+flat vector food illustration, top-down view, one portion of Indonesian sup sawi wortel (clear mustard green and carrot soup) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[S15.jpg]  Tumis labu siam wortel
+flat vector food illustration, top-down view, one portion of Indonesian tumis labu siam wortel (stir-fried chayote and carrot strips) on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+--- BUAH ---
+
+[F01.jpg]  Pisang
+flat vector food illustration, top-down view, one portion of Indonesian one banana on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[F02.jpg]  Pepaya
+flat vector food illustration, top-down view, one portion of Indonesian papaya slices on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[F03.jpg]  Jeruk
+flat vector food illustration, top-down view, one portion of Indonesian one orange citrus fruit on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[F04.jpg]  Melon
+flat vector food illustration, top-down view, one portion of Indonesian green honeydew melon slices on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[F05.jpg]  Semangka
+flat vector food illustration, top-down view, one portion of Indonesian watermelon slices on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[F06.jpg]  Salak
+flat vector food illustration, top-down view, one portion of Indonesian salak snake fruit, one peeled and one unpeeled on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[F07.jpg]  Apel
+flat vector food illustration, top-down view, one portion of Indonesian one red apple on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style
+
+[F08.jpg]  Nanas
+flat vector food illustration, top-down view, one portion of Indonesian pineapple slices on a plain light warm-grey background, soft shadow, simple shapes, no text, no plate rim, centered, consistent minimal style

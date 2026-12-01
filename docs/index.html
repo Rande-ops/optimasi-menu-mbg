@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu MBG · Optimasi Menu Makan Bergizi Gratis</title>
+  <meta name="description" content="Alat bantu menyusun menu makan siang MBG 5 hari yang memenuhi target gizi Permenkes 28/2019, sesuai anggaran, dan bervariasi, memakai Genetic Algorithm dan harga pasar lokal.">
+  <meta name="theme-color" content="#0E6B4F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='4' width='28' height='24' rx='6' fill='%230E6B4F'/%3E%3Crect x='5' y='7' width='11' height='18' rx='2.5' fill='%23F4C542'/%3E%3Crect x='18' y='7' width='9' height='8' rx='2.5' fill='%23fff'/%3E%3Crect x='18' y='17' width='9' height='8' rx='2.5' fill='%237FD1A8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#beranda" aria-label="Menu MBG, beranda">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="4" width="28" height="24" rx="6" fill="currentColor"/><rect x="5" y="7" width="11" height="18" rx="2.5" fill="#F4C542"/><rect x="18" y="7" width="9" height="8" rx="2.5" fill="#fff"/><rect x="18" y="17" width="9" height="8" rx="2.5" fill="#7FD1A8"/></svg>
+      <span><b>Menu MBG</b><small>Optimasi menu bergizi</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Buka menu navigasi">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav id="nav" class="nav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#susun">Susun Menu</a>
+      <a href="#resep">Resep</a>
+      <a href="#harga">Harga Pasar</a>
+      <a href="#metode">Metode &amp; Evaluasi</a>
+      <a href="#panduan">Panduan</a>
+      <a class="nav-cta" href="#susun">Mulai</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============================================================ BERANDA -->
+<section class="page" data-page="beranda">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Program Makan Bergizi Gratis · Proyek KKPM UGM</p>
+        <h1>Menu makan siang sekolah yang bergizi, hemat, dan tidak membosankan.</h1>
+        <p class="lead">Alat bantu bagi dapur SPPG untuk menyusun menu 5 hari sekolah dari resep lokal. Menu dihitung terhadap
+          target gizi Permenkes 28/2019, anggaran bahan baku per porsi, dan harga nyata dari 10 pasar di Sleman dan Kota Yogyakarta.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#susun">Susun menu sekarang</a>
+          <a class="btn btn-ghost btn-lg" href="#metode">Lihat cara kerjanya</a>
+        </div>
+        <ul class="hero-points">
+          <li>Berjalan di browser, tanpa instalasi</li>
+          <li>Hasil siap cetak dan diunduh (CSV)</li>
+          <li>Daftar belanja lengkap dengan sumber pasar</li>
+        </ul>
+      </div>
+      <figure class="hero-card" aria-label="Contoh menu satu hari">
+        <div class="hero-card-head"><span>Contoh · Senin</span><b id="hero-biaya">Rp7.120 / porsi</b></div>
+        <div id="hero-ompreng"></div>
+        <figcaption class="status ok">Semua target gizi dan anggaran terpenuhi</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <ul class="stats" id="stats"></ul>
+
+    <section class="block">
+      <div class="block-head">
+        <p class="eyebrow">Masalah yang diselesaikan</p>
+        <h2>Menyusun menu MBG itu masalah optimasi, bukan sekadar daftar belanja.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-ic" aria-hidden="true">₨</span>
+          <h3>Anggaran ketat</h3>
+          <p>Rp8.000–10.000 per porsi untuk bahan baku. Satu lauk yang salah pilih dapat membuat seluruh hari melebihi anggaran.</p>
+        </article>
+        <article class="card">
+          <span class="card-ic" aria-hidden="true">⚖</span>
+          <h3>Tujuh target gizi sekaligus</h3>
+          <p>Energi, protein, lemak, karbohidrat, serat, zat besi, dan kalsium harus 30–35% AKG, dengan batas atas untuk energi dan lemak.</p>
+        </article>
+        <article class="card">
+          <span class="card-ic" aria-hidden="true">↻</span>
+          <h3>Anak cepat bosan</h3>
+          <p>Hidangan dan bahan utama tidak boleh berulang terlalu sering. Dengan 63 resep ada sekitar 10<sup>25</sup> kombinasi menu mingguan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <p class="eyebrow">Manfaat</p>
+        <h2>Siapa yang terbantu</h2>
+      </div>
+      <div class="grid-2">
+        <article class="benefit">
+          <h3>Ahli gizi dan kepala SPPG</h3>
+          <p>Draf menu 4–5 minggu yang sudah dicek terhadap target gizi dan anggaran dalam hitungan detik, lengkap dengan daftar belanja dalam kilogram untuk ribuan porsi.</p>
+        </article>
+        <article class="benefit">
+          <h3>Sekolah dan orang tua</h3>
+          <p>Kartu menu mingguan siap cetak yang menunjukkan isi ompreng setiap hari dan kandungan gizinya secara transparan.</p>
+        </article>
+        <article class="benefit">
+          <h3>Pemerintah daerah dan BGN</h3>
+          <p>Perbandingan biaya antarpasar dan simulasi anggaran: apa yang terjadi pada gizi bila anggaran turun atau harga naik.</p>
+        </article>
+        <article class="benefit">
+          <h3>Peneliti dan mahasiswa</h3>
+          <p>Model, data, dan hasil eksperimen terbuka: GA dibandingkan random search, penalti kuadrat dan linear, serta uji sensitivitas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <p class="eyebrow">Alur kerja</p>
+        <h2>Empat langkah dari target gizi ke daftar belanja</h2>
+      </div>
+      <ol class="steps">
+        <li><b>Pilih kelompok penerima</b><span>SD kelas 1–3 atau 4–6. Target gizi dan anggaran terisi otomatis.</span></li>
+        <li><b>Atur pasar dan batasan</b><span>Pilih pasar sumber harga, jumlah porsi, bahan yang dihindari (alergi), dan preferensi nasi.</span></li>
+        <li><b>Algoritma menyusun menu</b><span>Genetic Algorithm mencari kombinasi terbaik, lalu pencarian lokal menutup kekurangan gizi yang tersisa.</span></li>
+        <li><b>Tinjau, cetak, belanja</b><span>Bandingkan beberapa opsi minggu, cek status gizi tiap hari, lalu unduh menu dan daftar belanja.</span></li>
+      </ol>
+    </section>
+
+    <section class="cta-band">
+      <div>
+        <h2>Coba dengan data Anda</h2>
+        <p>Nilai default sudah mengikuti Permenkes 28/2019 dan anggaran BGN. Anda cukup menekan satu tombol.</p>
+      </div>
+      <a class="btn btn-light btn-lg" href="#susun">Buka penyusun menu</a>
+    </section>
+  </div>
+</section>
+
+<!-- ============================================================ SUSUN MENU -->
+<section class="page" data-page="susun" hidden>
+  <div class="wrap page-head">
+    <h1>Susun menu mingguan</h1>
+    <p>Atur batasan di panel kiri, lalu tekan <b>Susun menu</b>. Nilai default sudah sesuai pedoman, jadi Anda bisa langsung mencoba.</p>
+  </div>
+  <div class="wrap planner">
+    <aside class="panel" aria-label="Pengaturan menu">
+      <form id="form" novalidate>
+        <fieldset class="field">
+          <legend>Kelompok penerima</legend>
+          <div class="seg" role="radiogroup">
+            <label><input type="radio" name="kelompok" value="kelas1_3" checked><span>SD kelas 1–3<small>7–9 tahun</small></span></label>
+            <label><input type="radio" name="kelompok" value="kelas4_6"><span>SD kelas 4–6<small>10–12 tahun</small></span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="pasar">Pasar sumber harga</label>
+          <select id="pasar"></select>
+          <p class="hint">Bahan yang tidak dijual di pasar terpilih memakai harga tengah (median) dari 10 pasar.</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="porsi">Porsi per hari</label>
+            <input id="porsi" type="number" inputmode="numeric" min="1" max="100000" step="50">
+          </div>
+          <div class="field">
+            <label for="anggaran">Anggaran / porsi</label>
+            <div class="input-pre"><span>Rp</span><input id="anggaran" type="number" inputmode="numeric" min="1000" max="50000" step="250"></div>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="minggu">Opsi minggu</label>
+            <select id="minggu">
+              <option value="1">1 minggu</option><option value="2">2 minggu</option><option value="3">3 minggu</option>
+              <option value="4" selected>4 minggu (1 siklus)</option><option value="5">5 minggu</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="nasi">Nasi minimal</label>
+            <select id="nasi">
+              <option value="0">Bebas</option><option value="2">2 hari / minggu</option><option value="3" selected>3 hari / minggu</option>
+              <option value="4">4 hari / minggu</option><option value="5">Setiap hari</option>
+            </select>
+          </div>
+        </div>
+        <p class="hint hint-tight">Setiap opsi minggu dihukum bila mengulang resep minggu sebelumnya, sehingga menu tiap minggu berbeda.</p>
+
+        <fieldset class="field">
+          <legend>Hindari bahan <span class="muted">(alergi atau tidak tersedia)</span></legend>
+          <div class="chips" id="alergi"></div>
+          <details class="more">
+            <summary>Pilih bahan lain</summary>
+            <div class="chips chips-sm" id="bahan-lain"></div>
+          </details>
+        </fieldset>
+
+        <details class="adv">
+          <summary>Target gizi per porsi</summary>
+          <p class="hint">Default = 30–35% Angka Kecukupan Gizi harian, karena makan siang kira-kira sepertiga kebutuhan sehari. Kosongkan <i>maks</i> bila tanpa batas atas.</p>
+          <div class="target-table" id="target"></div>
+        </details>
+
+        <details class="adv">
+          <summary>Pengaturan algoritma</summary>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="lokal" checked> <span><b>Prioritaskan kelayakan</b> — pencarian lokal setelah GA untuk menutup kekurangan gizi (disarankan)</span></label>
+          </div>
+          <div class="field">
+            <label for="penalti">Bentuk penalti</label>
+            <select id="penalti"><option value="kuadrat" selected>Kuadrat (sesuai proposal)</option><option value="linear">Linear</option></select>
+            <p class="hint">Dengan pencarian lokal aktif, penalti kuadrat memberi hasil terbaik. Tanpa pencarian lokal, linear lebih sering memenuhi target.</p>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="ga-pop">Populasi</label><input id="ga-pop" type="number" min="10" max="500" step="10"></div>
+            <div class="field"><label for="ga-gen">Generasi maks</label><input id="ga-gen" type="number" min="10" max="2000" step="10"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="ga-pc">p crossover</label><input id="ga-pc" type="number" min="0" max="1" step="0.05"></div>
+            <div class="field"><label for="ga-pm">p mutasi</label><input id="ga-pm" type="number" min="0" max="1" step="0.01"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="ga-seed">Seed acak</label><input id="ga-seed" type="number" min="0" step="1"></div>
+            <div class="field"><label for="ga-ww">Bobot beda minggu</label><input id="ga-ww" type="number" min="0" max="20" step="0.5"></div>
+          </div>
+          <p class="hint">Seed yang sama menghasilkan menu yang sama. Ganti seed untuk mendapat alternatif.</p>
+        </details>
+
+        <div class="panel-actions">
+          <button type="submit" class="btn btn-primary btn-block" id="btn-run">Susun menu</button>
+          <button type="button" class="btn btn-text" id="btn-reset">Kembalikan default</button>
+        </div>
+        <div class="progress" id="progress" hidden>
+          <div class="progress-bar"><span id="progress-fill"></span></div>
+          <p id="progress-text" aria-live="polite">Menyiapkan…</p>
+        </div>
+      </form>
+    </aside>
+
+    <div class="results" id="results" aria-live="polite">
+      <div class="empty">
+        <div class="empty-art" aria-hidden="true"></div>
+        <h2>Belum ada menu</h2>
+        <p>Tekan <b>Susun menu</b> untuk membuat menu dengan pengaturan default.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ RESEP -->
+<section class="page" data-page="resep" hidden>
+  <div class="wrap page-head">
+    <h1>Database resep</h1>
+    <p>Resep lauk dari dataset Cookpad yang disederhanakan, hidangan pokok, sayur, dan buah dari data gizi pangan Indonesia. Biaya dihitung dari harga median 10 pasar untuk porsi SD kelas 1–3.</p>
+  </div>
+  <div class="wrap">
+    <div class="toolbar">
+      <div class="search"><input id="cari-resep" type="search" placeholder="Cari resep atau bahan, mis. tempe" aria-label="Cari resep"></div>
+      <div class="chips" id="filter-komp" role="group" aria-label="Filter komponen"></div>
+      <select id="urut-resep" aria-label="Urutkan resep">
+        <option value="id">Urut: kode</option><option value="biaya">Termurah</option><option value="protein">Protein tertinggi</option><option value="energi">Energi tertinggi</option>
+      </select>
+    </div>
+    <p class="count" id="count-resep"></p>
+    <div class="recipe-grid" id="grid-resep"></div>
+    <div class="row-end"><button class="btn btn-ghost" id="unduh-resep">Unduh semua resep (CSV)</button></div>
+  </div>
+</section>
+
+<!-- ============================================================ HARGA -->
+<section class="page" data-page="harga" hidden>
+  <div class="wrap page-head">
+    <h1>Harga pasar</h1>
+    <p>Harga eceran per kg dari 10 pasar (29 Oktober – 2 November 2026). Sel hijau = termurah untuk bahan itu. Bahan bertanda <span class="tag tag-warn">sintetis</span> tidak tercatat di pasar sehingga harganya diperkirakan.</p>
+  </div>
+  <div class="wrap">
+    <div class="grid-2 market-top">
+      <div class="card">
+        <h2 class="h3">Keranjang acuan per pasar</h2>
+        <p class="muted small">Biaya rata-rata satu porsi untuk menu contoh (5 hari) bila semua bahan dibeli di pasar tersebut.</p>
+        <div id="pasar-bars"></div>
+      </div>
+      <div class="card">
+        <h2 class="h3">Catatan kualitas data</h2>
+        <ul class="notes" id="catatan-data"></ul>
+      </div>
+    </div>
+    <div class="toolbar">
+      <div class="search"><input id="cari-harga" type="search" placeholder="Cari bahan" aria-label="Cari bahan"></div>
+    </div>
+    <div class="table-wrap" id="tabel-harga"></div>
+  </div>
+</section>
+
+<!-- ============================================================ METODE -->
+<section class="page" data-page="metode" hidden>
+  <div class="wrap page-head">
+    <h1>Metode dan evaluasi</h1>
+    <p>Bagaimana menu dihitung, seberapa baik hasilnya, dan apa yang dikembangkan dari proposal.</p>
+  </div>
+  <div class="wrap prose-grid">
+    <nav class="toc" aria-label="Daftar isi">
+      <a href="#m-formulasi">Formulasi</a><a href="#m-fitness">Fungsi fitness</a><a href="#m-ga">Operator GA</a>
+      <a href="#m-baru">Pengembangan</a><a href="#m-hasil">Hasil eksperimen</a><a href="#m-evaluasi">Evaluasi konsep</a>
+    </nav>
+    <div class="prose">
+      <h2 id="m-formulasi">Formulasi masalah</h2>
+      <p>Satuan keputusan adalah <b>resep</b>, bukan bahan, sehingga keluaran bisa langsung dimasak dapur SPPG. Satu menu mingguan
+        adalah kromosom 25 gen: 5 hari × 5 komponen (pokok, lauk hewani, lauk nabati, sayur, buah). Setiap gen berisi indeks resep pada komponennya.</p>
+      <div class="chromo" id="chromo" aria-label="Ilustrasi kromosom 25 gen"></div>
+      <p>Biaya resep = Σ (gram BDD × harga per gram BDD) + bumbu. Gizi resep = Σ (gram BDD × kandungan per 100 g TKPI 2017) / 100.
+        Untuk kelas 4–6, semua porsi dikali faktor 1,18 (= 585/495 kkal).</p>
+
+      <h2 id="m-fitness">Fungsi fitness</h2>
+      <div class="formula">F = Σ<sub>hari</sub> [ C<sub>d</sub>/B + w<sub>G</sub>·P<sub>gizi</sub> + w<sub>U</sub>·P<sub>lebih</sub> + w<sub>B</sub>·P<sub>anggaran</sub> + w<sub>M</sub>·vMC ] + w<sub>V</sub>·V + w<sub>R</sub>·R + w<sub>W</sub>·W + w<sub>P</sub>·P<sub>nasi</sub>
+        <br>fitness = 1 / (1 + F)</div>
+      <dl class="defs">
+        <dt>P<sub>gizi</sub>, P<sub>lebih</sub></dt><dd>Kekurangan relatif di bawah target minimum dan kelebihan di atas target maksimum (energi, lemak).</dd>
+        <dt>P<sub>anggaran</sub></dt><dd>Kelebihan biaya relatif terhadap anggaran per porsi. Bobot terbesar (w<sub>B</sub> = 100).</dd>
+        <dt>vMC</dt><dd>Kelompok yang menumpuk dalam satu hari: dua sumber pati, dua olahan kedelai, dua gorengan.</dd>
+        <dt>V, R</dt><dd>Resep yang muncul lebih dari 2 kali seminggu; bahan utama yang berulang, makin berat bila jaraknya makin dekat (1 hari = 3, 2 hari = 2,5, …).</dd>
+        <dt>W</dt><dd>Pengulangan terhadap opsi minggu sebelumnya, agar siklus 4 minggu bervariasi.</dd>
+        <dt>P<sub>nasi</sub></dt><dd><span class="tag tag-new">baru</span> Kekurangan hari bernasi dibanding preferensi minimal.</dd>
+      </dl>
+
+      <h2 id="m-ga">Operator Genetic Algorithm</h2>
+      <div class="table-wrap"><table class="tbl">
+        <thead><tr><th>Komponen</th><th>Pilihan</th><th>Alasan</th></tr></thead>
+        <tbody>
+          <tr><td>Inisialisasi</td><td>Acak seragam, populasi 100</td><td>Ruang solusi ≈ 10<sup>25</sup>; tanpa heuristik awal agar tidak bias.</td></tr>
+          <tr><td>Seleksi</td><td>Tournament k = 3</td><td>Tekanan seleksi sedang, sederhana, tidak terpengaruh skala fitness.</td></tr>
+          <tr><td>Crossover</td><td>Uniform per hari, p = 0,8</td><td>Menukar satu hari utuh menjaga kombinasi hidangan yang sudah serasi.</td></tr>
+          <tr><td>Mutasi</td><td>Reset acak per gen, p = 0,04</td><td>≈ 1 gen per kromosom per generasi.</td></tr>
+          <tr><td>Elitisme</td><td>2 individu terbaik</td><td>Solusi terbaik tidak hilang.</td></tr>
+          <tr><td>Henti</td><td>300 generasi atau 50 generasi tanpa perbaikan</td><td>Konvergen rata-rata di generasi ~85.</td></tr>
+          <tr class="row-new"><td>Pencarian lokal <span class="tag tag-new">baru</span></td><td>Iterated local search: hill-climbing 1 gen, tukar urutan hari, 12 goyangan acak</td><td>Mengutamakan skor pelanggaran, baru F. Menutup kekurangan kecil yang tersisa.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2 id="m-baru">Pengembangan dari proposal</h2>
+      <div class="grid-2 tight">
+        <div class="card"><h3>Pencarian lokal (memetic GA)</h3><p>Uji 20 seed (penalti kuadrat): rata-rata hari yang memenuhi semua target naik dari <b>1,8 → 4,95 dari 5</b> (kelas 1–3) dan <b>2,2 → 5,0</b> (kelas 4–6), sementara biaya rata-rata justru turun sedikit (Rp7.355 → Rp7.298; Rp8.779 → Rp8.683). Pencarian lokal memakai hill-climbing per gen, tukar urutan hari, dan 12 kali goyangan acak (<i>iterated local search</i>).</p></div>
+        <div class="card"><h3>Preferensi nasi</h3><p>Menu murni hasil GA sering memilih singkong rebus 3 hari seminggu karena paling murah. Kini dapur dapat meminta nasi minimal N hari, sesuai kebiasaan makan anak.</p></div>
+        <div class="card"><h3>Pengecualian bahan</h3><p>Hindari telur, udang, ikan, kacang, kedelai, gluten, santan, atau bahan apa pun yang tidak tersedia. Resep yang memuatnya tidak dipakai.</p></div>
+        <div class="card"><h3>Siklus 4 minggu dan perbandingan pasar</h3><p>Opsi minggu saling berbeda, dan setiap menu dibandingkan biayanya di 10 pasar sehingga dapur tahu pasar mana yang paling hemat.</p></div>
+      </div>
+
+      <h2 id="m-hasil">Hasil eksperimen (30 run per konfigurasi)</h2>
+      <p>Diambil dari <code>kode_ga/hasil_eksperimen</code>. Pilih kelompok penerima:</p>
+      <div class="seg seg-inline" role="radiogroup" id="eks-kel">
+        <label><input type="radio" name="eks" value="kelas1_3" checked><span>Kelas 1–3</span></label>
+        <label><input type="radio" name="eks" value="kelas4_6"><span>Kelas 4–6</span></label>
+      </div>
+      <div id="eks-kpi" class="kpis kpis-sm"></div>
+      <h3>Kurva konvergensi rata-rata</h3>
+      <div id="eks-konv" class="chart"></div>
+      <h3>Sensitivitas</h3>
+      <div class="table-wrap" id="eks-sens"></div>
+      <h3>Uji Mann–Whitney U (α = 0,05)</h3>
+      <div class="table-wrap" id="eks-uji"></div>
+
+      <h2 id="m-evaluasi">Evaluasi konsep, tujuan, dan manfaat</h2>
+      <div class="verdict">
+        <div class="verdict-item ok"><b>Sudah tepat</b>
+          <ul>
+            <li>Resep sebagai satuan keputusan: keluaran langsung bisa dimasak, berbeda dari <i>diet problem</i> klasik.</li>
+            <li>Lima komponen sesuai pola “Isi Piringku” dan ompreng MBG.</li>
+            <li>Target 30–35% AKG Permenkes 28/2019 dan anggaran BGN sebagai batasan.</li>
+            <li>Harga nyata pasar lokal per gram BDD, dengan data sintetis yang diberi tanda.</li>
+            <li>Eksperimen lengkap: pembanding random search, uji statistik, sensitivitas.</li>
+          </ul>
+        </div>
+        <div class="verdict-item warn"><b>Perlu diperhatikan</b>
+          <ul>
+            <li><b>Kelayakan rendah:</b> GA saja rata-rata hanya ~2 dari 5 hari yang memenuhi semua target. Kini diatasi pencarian lokal.</li>
+            <li><b>Penalti R mendominasi F</b> (≈ 17 dari F ≈ 22). Lauk nabati hanya punya 3 bahan utama (tempe, tahu, kacang hijau) sehingga pengulangan tak terhindarkan. Saran: tambah resep nabati lain (oncom, kacang merah, jamur) atau hitung tempe–tahu sebagai variasi.</li>
+            <li><b>Zat gizi pembatas belum ada:</b> natrium, gula tambahan, vitamin A dan C. Penting untuk menu anak (batas garam dan gula Permenkes 30/2013).</li>
+            <li><b>Kalsium beras</b> 147 mg/100 g di TKPI tampak terlalu tinggi dan menggelembungkan kalsium menu.</li>
+            <li><b>Daya terima</b> (rasa, kebiasaan lokal) di luar cakupan, padahal menentukan sisa makanan. Saran: uji coba dengan survei plate waste.</li>
+            <li>Varian B (faktor porsi per resep) belum diimplementasikan; 63 resep dan 10 pasar DIY masih terbatas untuk skala nasional.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ PANDUAN -->
+<section class="page" data-page="panduan" hidden>
+  <div class="wrap page-head">
+    <h1>Panduan</h1>
+    <p>Penjelasan setiap isian dengan bahasa sederhana.</p>
+  </div>
+  <div class="wrap narrow">
+    <ol class="steps steps-v">
+      <li><b>Pilih kelompok penerima.</b><span>Anak kelas 4–6 butuh porsi lebih besar, sehingga target gizi dan anggarannya lebih tinggi (Rp10.000).</span></li>
+      <li><b>Pilih pasar.</b><span>Harga diambil dari pasar tempat dapur berbelanja. “Semua pasar” memakai harga tengah dari 10 pasar.</span></li>
+      <li><b>Isi porsi dan anggaran.</b><span>Jumlah porsi hanya mengubah total belanja, bukan isi menu. Anggaran adalah batas uang bahan untuk satu piring.</span></li>
+      <li><b>Atur preferensi.</b><span>Tentukan berapa hari minimal ada nasi dan bahan yang harus dihindari karena alergi atau tidak tersedia.</span></li>
+      <li><b>Tekan Susun menu.</b><span>Prosesnya beberapa detik. Pilih opsi minggu di tab atas hasil, klik hari untuk rincian, lalu unduh atau cetak.</span></li>
+    </ol>
+
+    <h2>Membaca hasil</h2>
+    <div class="legend-list">
+      <p><span class="pill ok">Sesuai</span> nilai gizi berada di dalam rentang target.</p>
+      <p><span class="pill dekat">Mendekati</span> meleset paling banyak 10% dari batas target.</p>
+      <p><span class="pill jauh">Jauh</span> meleset lebih dari 10%; pertimbangkan mengganti hidangan atau menaikkan anggaran.</p>
+    </div>
+
+    <h2>Pertanyaan umum</h2>
+    <div class="faq">
+      <details><summary>Apakah menu ini bisa langsung dipakai?</summary><p>Menu adalah draf yang sudah memenuhi perhitungan gizi dan biaya. Ahli gizi SPPG tetap perlu meninjau rasa, ketersediaan bahan, dan kebiasaan makan setempat sebelum dipakai.</p></details>
+      <details><summary>Mengapa ada hari yang masih kuning atau merah?</summary><p>Dengan anggaran dan resep yang ada, tidak selalu ada kombinasi yang memenuhi semua target. Coba naikkan anggaran sedikit, kurangi preferensi nasi, atau ganti seed acak untuk alternatif lain.</p></details>
+      <details><summary>Apa itu Genetic Algorithm?</summary><p>Cara mencari menu terbaik yang meniru seleksi alam: ratusan menu acak dinilai, menu yang baik “dikawinkan” dan sedikit diubah, lalu diulang ratusan generasi sampai tidak membaik lagi.</p></details>
+      <details><summary>Apa itu pencarian lokal / prioritaskan kelayakan?</summary><p>Setelah GA selesai, program mencoba mengganti satu hidangan demi satu hidangan dan menyimpan pergantian yang mengurangi kekurangan gizi atau kelebihan biaya. Ini membuat lebih banyak hari memenuhi semua target.</p></details>
+      <details><summary>Apa itu BDD?</summary><p>Bagian yang Dapat Dimakan. Pisang 100 g di pasar hanya ±75 g yang dimakan. Daftar belanja sudah memperhitungkannya, sehingga berat beli lebih besar dari berat di resep.</p></details>
+      <details><summary>Apa arti seed acak?</summary><p>Angka awal pengacak. Seed yang sama selalu memberi menu yang sama, sehingga hasil bisa diulang. Ganti angkanya untuk melihat alternatif menu.</p></details>
+      <details><summary>Apakah data saya dikirim ke server?</summary><p>Tidak. Semua perhitungan berjalan di browser Anda. Website ini hanya berkas statis.</p></details>
+    </div>
+
+    <h2>Sumber data</h2>
+    <ul class="notes">
+      <li>Target gizi: Permenkes No. 28 Tahun 2019 tentang Angka Kecukupan Gizi.</li>
+      <li>Kandungan gizi dan BDD: Tabel Komposisi Pangan Indonesia (TKPI) 2017.</li>
+      <li>Harga: data harga pangan pasar Kabupaten Sleman dan Kota Yogyakarta, 29 Okt – 2 Nov 2026.</li>
+      <li>Resep lauk: dataset Indonesian Food Recipes (Cookpad, Kaggle), disederhanakan untuk anak.</li>
+      <li>Anggaran dan kapasitas SPPG: Badan Gizi Nasional.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p><b>Menu MBG</b> · Proyek KKPM, Universitas Gadjah Mada, 2026.</p>
+    <p class="muted">Alat bantu perencanaan, bukan pengganti penilaian ahli gizi. Semua perhitungan berjalan di browser Anda.</p>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="modal-title">
+  <div class="modal-head">
+    <h2 id="modal-title"></h2>
+    <button class="icon-btn" id="modal-close" aria-label="Tutup">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="modal-body" id="modal-body"></div>
+</dialog>
+
+<div id="print-area" aria-hidden="true"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ga.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
